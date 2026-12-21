@@ -32,7 +32,6 @@ export default function Home() {
           <Image source={require('../../../assets/brand/header.png')} style={styles.logo} accessible={false} />
           <View style={{ flex: 1 }}>
             <Wordmark />
-            <T w={500} size={12} color={t.brand}>จ่ายง่าย ทุกประเทศ</T>
           </View>
           <CountryButton currency={currency} />
         </View>

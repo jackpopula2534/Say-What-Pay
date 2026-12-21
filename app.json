@@ -8,7 +8,14 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.payabroad.app"
+      "bundleIdentifier": "com.payabroad.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Say What Pay ใช้ไมโครโฟนเพื่อฟังราคาที่ผู้ขายพูด",
+        "NSSpeechRecognitionUsageDescription": "Say What Pay ใช้การรู้จำเสียงเพื่อแปลงราคาที่ผู้ขายพูดเป็นตัวเลข",
+        "CFBundleDevelopmentRegion": "th",
+        "CFBundleLocalizations": ["th", "en", "zh-Hans", "ja", "vi"]
+      }
     },
     "android": {
       "adaptiveIcon": {

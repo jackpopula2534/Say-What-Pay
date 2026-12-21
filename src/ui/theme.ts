@@ -45,6 +45,7 @@ export const cardShadow = {
 export const ICONS = {
   back: 'M15 18l-6-6 6-6',
   right: 'M9 6l6 6-6 6',
+  down: 'M6 9l6 6 6-6',
   mic: 'M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3',
   wallet: 'M3 7h15a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7zM3 7l12-3v3M16 14h2',
   clock: 'M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18zM12 7v5l3 2',

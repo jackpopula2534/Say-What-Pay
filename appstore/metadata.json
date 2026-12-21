@@ -1,0 +1,35 @@
+{
+  "app_name": {
+    "th": "Say What Pay",
+    "en": "Say What Pay"
+  },
+  "subtitle": {
+    "th": "จ่ายง่าย ทุกประเทศ",
+    "en": "Easy payments abroad"
+  },
+  "category": {
+    "primary": "Travel",
+    "secondary": "Finance"
+  },
+  "description": {
+    "th": "Say What Pay ช่วยให้คนไทยจ่ายเงินต่างประเทศได้อย่างมั่นใจ\n\nเคยไปเที่ยวต่างประเทศแล้วฟังราคาไม่ออกไหม? ไม่รู้ว่าต้องหยิบแบงค์ไหน? Say What Pay ช่วยคุณได้!\n\n--- ฟังราคาอัตโนมัติ ---\nแค่เปิดแอปแล้วให้ผู้ขายพูดราคา แอปจะแปลงเป็นตัวเลขและแสดงเป็นเงินบาทให้ทันที รองรับ 5 ภาษา: จีน, ญี่ปุ่น, อังกฤษ, สิงคโปร์, เวียดนาม\n\n--- ดูธนบัตรและเหรียญ ---\nไม่รู้จักเงินต่างประเทศ? ดูรูปธนบัตรและเหรียญทุกชนิดในแอป พร้อมบอกว่าต้องหยิบแบงค์ไหนให้พอดี\n\n--- สนทนากับผู้ขาย ---\nมีประโยคสำเร็จรูปกว่า 100 ประโยค พร้อมคำอ่านภาษาไทย แปลภาษาออฟไลน์ได้โดยไม่ต้องใช้เน็ต\n\n--- บันทึกการใช้จ่าย ---\nบันทึกทุกรายการจ่าย สรุปยอดเป็นเงินบาท ดูย้อนหลังได้ตลอดทริป\n\n--- ทำงานออฟไลน์ ---\nฟังราคาและแปลภาษาได้โดยไม่ต้องต่อเน็ต เหมาะสำหรับเที่ยวต่างประเทศ\n\n--- ไม่เก็บข้อมูลส่วนตัว ---\nทุกอย่างทำงานบนเครื่องของคุณ ไม่มีการส่งข้อมูลไปเซิร์ฟเวอร์ภายนอก\n\nรองรับ 5 สกุลเงิน:\n• หยวน (CNY) - จีน\n• เยน (JPY) - ญี่ปุ่น\n• ดอลลาร์สหรัฐ (USD) - อเมริกา\n• ดอลลาร์สิงคโปร์ (SGD) - สิงคโปร์\n• ด่อง (VND) - เวียดนาม\n\nดาวน์โหลดฟรี เที่ยวสบาย จ่ายง่าย!",
+    "en": "Say What Pay helps Thai travelers pay confidently abroad.\n\nEver traveled abroad and couldn't understand the price? Didn't know which bill to give? Say What Pay is here to help!\n\n--- Automatic Price Recognition ---\nJust open the app and let the vendor speak the price. The app converts it to numbers and shows the Thai Baht equivalent instantly. Supports 5 languages: Chinese, Japanese, English, Singaporean English, Vietnamese.\n\n--- Visual Cash Guide ---\nUnfamiliar with foreign currency? View all banknotes and coins in the app. It tells you exactly which bills to hand over.\n\n--- Conversation Helper ---\nOver 100 ready-made phrases with Thai pronunciation guides. Offline translation works without internet.\n\n--- Spending Tracker ---\nRecord every payment. See totals in Thai Baht. Review your entire trip spending.\n\n--- Works Offline ---\nPrice recognition and translation work without internet. Perfect for traveling abroad.\n\n--- Privacy First ---\nEverything works on your device. No data is sent to external servers.\n\nSupports 5 currencies:\n• Chinese Yuan (CNY)\n• Japanese Yen (JPY)\n• US Dollar (USD)\n• Singapore Dollar (SGD)\n• Vietnamese Dong (VND)\n\nDownload free. Travel easy. Pay confidently!"
+  },
+  "keywords": {
+    "th": "เที่ยว,ต่างประเทศ,แลกเงิน,อัตราแลกเปลี่ยน,จีน,ญี่ปุ่น,เวียดนาม,สิงคโปร์,แปลภาษา,ธนบัตร",
+    "en": "travel,abroad,currency,exchange,china,japan,vietnam,singapore,translate,banknotes"
+  },
+  "whats_new": {
+    "th": "เวอร์ชันแรก! รองรับ 5 สกุลเงิน พร้อมฟังราคาอัตโนมัติ แปลภาษาออฟไลน์ และดูธนบัตรต่างประเทศ",
+    "en": "First release! Supports 5 currencies with automatic price recognition, offline translation, and foreign cash visual guides."
+  },
+  "promotional_text": {
+    "th": "เที่ยวต่างประเทศไม่ต้องกลัวฟังราคาไม่ออก!",
+    "en": "Travel abroad without fear of language barriers!"
+  },
+  "support_url": "https://YOUR_USERNAME.github.io/Say-What-Pay/appstore/support.html",
+  "privacy_policy_url": "https://YOUR_USERNAME.github.io/Say-What-Pay/appstore/privacy-policy.html",
+  "copyright": "2026 Say What Pay",
+  "age_rating": "4+",
+  "price": "Free"
+}

@@ -1,8 +1,8 @@
 import { router } from 'expo-router';
 import React from 'react';
-import { Image, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
+import { Image, Pressable, StyleSheet } from 'react-native';
 import type { Currency } from '../core/types';
-import { T } from './kit';
+import { Icon, T } from './kit';
 import { useTheme } from './theme';
 
 const flags = {
@@ -14,28 +14,31 @@ const flags = {
 };
 
 export function CountryFlag({ country, width = 44 }: { country: Currency['countryCode']; width?: number }) {
-  return <Image accessible={false} source={flags[country]} style={{ width, height: width * 13 / 18 }} />;
+  return <Image accessible={false} source={flags[country]} style={{ width, height: (width * 13) / 18, borderRadius: Math.max(4, Math.round(width * 0.14)) }} />;
 }
 
 export function CountryButton({ currency }: { currency: Currency }) {
   const t = useTheme();
-  const { width, fontScale } = useWindowDimensions();
-  const compact = width / fontScale < (currency.countryCode === 'US' ? 400 : 380);
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={`เปลี่ยนประเทศและสกุลเงิน ตอนนี้ ${currency.nameTh} ${currency.code}`}
       onPress={() => router.push('/country')}
-      style={[styles.button, { backgroundColor: t.s1, borderColor: t.line }]}>
+      hitSlop={6}
+      style={({ pressed }) => [styles.button, { opacity: pressed ? 0.65 : 1 }]}>
       <CountryFlag country={currency.countryCode} width={30} />
-      <T w={600} size={14}>{compact ? currency.code : `${currency.nameTh} · ${currency.code}`}</T>
+      <T w={700} size={17}>{currency.nameTh}</T>
+      <Icon name="down" size={16} color={t.brand} stroke={2.6} />
     </Pressable>
   );
 }
 
 const styles = StyleSheet.create({
   button: {
-    minHeight: 44, paddingHorizontal: 12, borderRadius: 22, borderWidth: 1,
-    flexDirection: 'row', alignItems: 'center', gap: 8,
+    minHeight: 44,
+    paddingHorizontal: 4,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 7,
   },
 });

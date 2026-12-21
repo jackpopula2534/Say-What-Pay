@@ -15,7 +15,7 @@ const letters = {
 
 const speechBubble = 'M21 0H162Q184 0 184 22V44Q184 66 162 66H92L76 78Q70 82 70 75V66H21Q0 66 0 44V22Q0 0 21 0Z';
 
-export function Wordmark() {
+export function Wordmark({ height = 30, maxWidth = 160 }: { height?: number; maxWidth?: number } = {}) {
   const t = useTheme();
   return (
     <Svg
@@ -23,8 +23,8 @@ export function Wordmark() {
       accessibilityRole="image"
       accessibilityLabel="Say What Pay"
       width="100%"
-      height={30}
-      style={{ maxWidth: 160 }}
+      height={height}
+      style={{ maxWidth }}
       viewBox="0 -7 589 110"
       preserveAspectRatio="xMinYMid meet">
       <G fill={t.plum} fillRule="evenodd" transform="matrix(1 0 -0.14054 1 13 0)">

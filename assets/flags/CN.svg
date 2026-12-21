@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 104" width="288" height="208">
+  <title>จีน</title>
+  <defs>
+    <clipPath id="CN-edge"><rect width="144" height="104" rx="22"/></clipPath>
+    <linearGradient id="CN-light" x1=".25" y1="0" x2=".55" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".12"/>
+      <stop offset=".44" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#131B41" stop-opacity=".07"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#CN-edge)">
+    <rect x="0" y="0" width="144" height="104" fill="#E32932"/>
+    <path fill="#FFDE38" d="M30 14.3L34.2 27.22L47.78 27.22L36.79 35.21L40.99 48.13L30 40.14L19.01 48.13L23.21 35.21L12.22 27.22L25.8 27.22ZM52.15 15.78L54.65 12.08L51.91 8.55L56.2 9.79L58.71 6.09L58.85 10.56L63.15 11.8L58.94 13.32L59.09 17.78L56.35 14.26ZM63.01 25.38L66.84 23.08L65.83 18.73L69.2 21.66L73.04 19.36L71.29 23.47L74.66 26.4L70.21 26.01L68.46 30.13L67.46 25.77ZM62.98 39.76L67.42 39.27L68.31 34.89L70.16 38.96L74.6 38.46L71.3 41.47L73.15 45.54L69.26 43.33L65.96 46.35L66.86 41.97ZM52.06 49.34L56.29 50.76L58.95 47.17L58.91 51.64L63.15 53.06L58.89 54.4L58.85 58.87L56.25 55.23L51.99 56.57L54.65 52.98Z"/>
+    <rect width="144" height="104" fill="url(#CN-light)"/>
+    <rect x="1.5" y="1.5" width="141" height="101" rx="20.5" fill="none" stroke="#121B40" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>

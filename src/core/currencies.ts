@@ -1,0 +1,137 @@
+import type { Currency, Denomination, DenominationSpec } from './types';
+
+const withUnit = (unitLabel: string, list: DenominationSpec[]): Denomination[] => list.map((d) => ({ ...d, unitLabel }));
+
+export const CNY: Currency = {
+  code: 'CNY',
+  nameTh: 'จีน',
+  symbol: '¥',
+  countryCode: 'CN',
+  unitTh: 'หยวน',
+  subUnitTh: 'เจี่ยว',
+  minorPerUnit: 100,
+  decimals: 2,
+  speechLang: 'zh-CN',
+  languageTh: 'ภาษาจีนกลาง',
+  canListen: true,
+  sampleRateToThb: 4.75,
+  denominations: withUnit('หยวน', [
+    { id: 'n100', value: 10000, kind: 'note', label: '100', name: 'ธนบัตร 100 หยวน', short: '100 หยวน', hint: 'สีแดงชมพู', artwork: 'CNY-100' },
+    { id: 'n50', value: 5000, kind: 'note', label: '50', name: 'ธนบัตร 50 หยวน', short: '50 หยวน', hint: 'สีเขียว', artwork: 'CNY-50' },
+    { id: 'n20', value: 2000, kind: 'note', label: '20', name: 'ธนบัตร 20 หยวน', short: '20 หยวน', hint: 'สีน้ำตาล', artwork: 'CNY-20' },
+    { id: 'n10', value: 1000, kind: 'note', label: '10', name: 'ธนบัตร 10 หยวน', short: '10 หยวน', hint: 'สีฟ้า', artwork: 'CNY-10' },
+    { id: 'n5', value: 500, kind: 'note', label: '5', name: 'ธนบัตร 5 หยวน', short: '5 หยวน', hint: 'สีม่วง', artwork: 'CNY-5' },
+    { id: 'c1', value: 100, kind: 'coin', label: '1', name: 'เหรียญ 1 หยวน', short: '1 หยวน', hint: 'สีเงิน · เหรียญใหญ่', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c05', value: 50, kind: 'coin', label: '0.5', name: 'เหรียญ 5 เจี่ยว', short: '0.5 หยวน', hint: '0.5 หยวน · สีทอง', colors: ['#FFE7A6', '#EBBE4E', '#A57A1C'], ink: '#4C360A' },
+    { id: 'c01', value: 10, kind: 'coin', label: '0.1', name: 'เหรียญ 1 เจี่ยว', short: '0.1 หยวน', hint: '0.1 หยวน · เล็กสุด', colors: ['#F6F7F9', '#CFD4DA', '#9CA3AB'], ink: '#3A4049' },
+  ]),
+};
+
+export const JPY: Currency = {
+  code: 'JPY',
+  nameTh: 'ญี่ปุ่น',
+  symbol: '¥',
+  countryCode: 'JP',
+  unitTh: 'เยน',
+  minorPerUnit: 1,
+  decimals: 0,
+  speechLang: 'ja-JP',
+  languageTh: 'ภาษาญี่ปุ่น',
+  canListen: true,
+  sampleRateToThb: 0.22,
+  denominations: withUnit('เยน', [
+    { id: 'n10000', value: 10000, kind: 'note', label: '10000', name: 'ธนบัตร 10,000 เยน', short: '10,000 เยน', hint: 'สีน้ำตาล · ใบใหญ่สุด', artwork: 'JPY-10000' },
+    { id: 'n5000', value: 5000, kind: 'note', label: '5000', name: 'ธนบัตร 5,000 เยน', short: '5,000 เยน', hint: 'สีม่วง', artwork: 'JPY-5000' },
+    { id: 'n1000', value: 1000, kind: 'note', label: '1000', name: 'ธนบัตร 1,000 เยน', short: '1,000 เยน', hint: 'สีฟ้า', artwork: 'JPY-1000' },
+    { id: 'c500', value: 500, kind: 'coin', label: '500', name: 'เหรียญ 500 เยน', short: '500 เยน', hint: 'สีทองอ่อน · ใหญ่สุด', colors: ['#FFF0C2', '#E6C877', '#A88A3A'], ink: '#4C3A0A' },
+    { id: 'c100', value: 100, kind: 'coin', label: '100', name: 'เหรียญ 100 เยน', short: '100 เยน', hint: 'สีเงิน', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c50', value: 50, kind: 'coin', label: '50', name: 'เหรียญ 50 เยน', short: '50 เยน', hint: 'สีเงิน · มีรูตรงกลาง', colors: ['#F6F7F9', '#CFD4DA', '#9CA3AB'], ink: '#3A4049' },
+    { id: 'c10', value: 10, kind: 'coin', label: '10', name: 'เหรียญ 10 เยน', short: '10 เยน', hint: 'สีทองแดง', colors: ['#F6D2B5', '#CE8F5E', '#8A5429'], ink: '#4A2A10' },
+    { id: 'c5', value: 5, kind: 'coin', label: '5', name: 'เหรียญ 5 เยน', short: '5 เยน', hint: 'สีทอง · มีรูตรงกลาง', colors: ['#FFE7A6', '#EBBE4E', '#A57A1C'], ink: '#4C360A' },
+    { id: 'c1', value: 1, kind: 'coin', label: '1', name: 'เหรียญ 1 เยน', short: '1 เยน', hint: 'สีเงินขาว · เบาและเล็กสุด', colors: ['#FFFFFF', '#E3E6EA', '#B4BAC2'], ink: '#4A505A' },
+  ]),
+};
+
+export const USD: Currency = {
+  code: 'USD',
+  nameTh: 'สหรัฐอเมริกา',
+  symbol: '$',
+  countryCode: 'US',
+  unitTh: 'ดอลลาร์',
+  subUnitTh: 'เซนต์',
+  minorPerUnit: 100,
+  decimals: 2,
+  speechLang: 'en-US',
+  languageTh: 'ภาษาอังกฤษ',
+  canListen: true,
+  sampleRateToThb: 34.5,
+  denominations: withUnit('ดอลลาร์', [
+    { id: 'n100', value: 10000, kind: 'note', label: '100', name: 'ธนบัตร 100 ดอลลาร์', short: '$100', hint: 'สีฟ้าอ่อน · Benjamin Franklin', artwork: 'USD-100' },
+    { id: 'n50', value: 5000, kind: 'note', label: '50', name: 'ธนบัตร 50 ดอลลาร์', short: '$50', hint: 'สีแดงอ่อน · Ulysses Grant', artwork: 'USD-50' },
+    { id: 'n20', value: 2000, kind: 'note', label: '20', name: 'ธนบัตร 20 ดอลลาร์', short: '$20', hint: 'สีเขียว · Andrew Jackson · พบบ่อยสุด', artwork: 'USD-20' },
+    { id: 'n10', value: 1000, kind: 'note', label: '10', name: 'ธนบัตร 10 ดอลลาร์', short: '$10', hint: 'สีส้ม · Alexander Hamilton', artwork: 'USD-10' },
+    { id: 'n5', value: 500, kind: 'note', label: '5', name: 'ธนบัตร 5 ดอลลาร์', short: '$5', hint: 'สีม่วงอ่อน · Abraham Lincoln', artwork: 'USD-5' },
+    { id: 'n1', value: 100, kind: 'note', label: '1', name: 'ธนบัตร 1 ดอลลาร์', short: '$1', hint: 'สีเขียวเทา · George Washington', artwork: 'USD-1' },
+    { id: 'c100', value: 100, kind: 'coin', label: '1', name: 'เหรียญ 1 ดอลลาร์', short: '$1', hint: 'สีทอง · Sacagawea', colors: ['#FFE7A6', '#EBBE4E', '#A57A1C'], ink: '#4C360A' },
+    { id: 'c25', value: 25, kind: 'coin', label: '0.25', name: 'เหรียญ 25 เซนต์ (Quarter)', short: '25¢', hint: 'สีเงิน · ใหญ่สุด', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c10', value: 10, kind: 'coin', label: '0.10', name: 'เหรียญ 10 เซนต์ (Dime)', short: '10¢', hint: 'สีเงิน · เล็กที่สุด', colors: ['#F4F5F7', '#C8CDD3', '#8A919A'], ink: '#3A4049' },
+    { id: 'c5', value: 5, kind: 'coin', label: '0.05', name: 'เหรียญ 5 เซนต์ (Nickel)', short: '5¢', hint: 'สีเงิน · หนา', colors: ['#F6F7F9', '#CFD4DA', '#9CA3AB'], ink: '#3A4049' },
+    { id: 'c1', value: 1, kind: 'coin', label: '0.01', name: 'เหรียญ 1 เซนต์ (Penny)', short: '1¢', hint: 'สีทองแดง', colors: ['#F6D2B5', '#CE8F5E', '#8A5429'], ink: '#4A2A10' },
+  ]),
+};
+
+export const SGD: Currency = {
+  code: 'SGD',
+  nameTh: 'สิงคโปร์',
+  symbol: 'S$',
+  countryCode: 'SG',
+  unitTh: 'ดอลลาร์',
+  subUnitTh: 'เซนต์',
+  minorPerUnit: 100,
+  decimals: 2,
+  speechLang: 'en-SG',
+  languageTh: 'ภาษาอังกฤษ',
+  canListen: true,
+  sampleRateToThb: 25.5,
+  denominations: withUnit('ดอลลาร์', [
+    { id: 'n100', value: 10000, kind: 'note', label: '100', name: 'ธนบัตร 100 ดอลลาร์', short: '$100', hint: 'สีส้มน้ำตาล · ใบใหญ่สุด', artwork: 'SGD-100' },
+    { id: 'n50', value: 5000, kind: 'note', label: '50', name: 'ธนบัตร 50 ดอลลาร์', short: '$50', hint: 'สีน้ำเงิน', artwork: 'SGD-50' },
+    { id: 'n10', value: 1000, kind: 'note', label: '10', name: 'ธนบัตร 10 ดอลลาร์', short: '$10', hint: 'สีแดง', artwork: 'SGD-10' },
+    { id: 'n5', value: 500, kind: 'note', label: '5', name: 'ธนบัตร 5 ดอลลาร์', short: '$5', hint: 'สีเขียว', artwork: 'SGD-5' },
+    { id: 'n2', value: 200, kind: 'note', label: '2', name: 'ธนบัตร 2 ดอลลาร์', short: '$2', hint: 'สีม่วง', artwork: 'SGD-2' },
+    { id: 'c1', value: 100, kind: 'coin', label: '1', name: 'เหรียญ 1 ดอลลาร์', short: '$1', hint: 'สีทองขอบเงิน', colors: ['#FFE7A6', '#EBBE4E', '#A57A1C'], ink: '#4C360A' },
+    { id: 'c50', value: 50, kind: 'coin', label: '0.50', name: 'เหรียญ 50 เซนต์', short: '50¢', hint: 'สีเงิน · เหรียญใหญ่', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c20', value: 20, kind: 'coin', label: '0.20', name: 'เหรียญ 20 เซนต์', short: '20¢', hint: 'สีเงิน', colors: ['#F6F7F9', '#CFD4DA', '#9CA3AB'], ink: '#3A4049' },
+    { id: 'c10', value: 10, kind: 'coin', label: '0.10', name: 'เหรียญ 10 เซนต์', short: '10¢', hint: 'สีเงิน · เล็ก', colors: ['#F4F5F7', '#C8CDD3', '#8A919A'], ink: '#3A4049' },
+    { id: 'c5', value: 5, kind: 'coin', label: '0.05', name: 'เหรียญ 5 เซนต์', short: '5¢', hint: 'สีทองแดง · เล็กสุด', colors: ['#F6D2B5', '#CE8F5E', '#8A5429'], ink: '#4A2A10' },
+  ]),
+};
+
+export const VND: Currency = {
+  code: 'VND',
+  nameTh: 'เวียดนาม',
+  symbol: '₫',
+  countryCode: 'VN',
+  unitTh: 'ดอง',
+  minorPerUnit: 1,
+  decimals: 0,
+  speechLang: 'vi-VN',
+  languageTh: 'ภาษาเวียดนาม',
+  canListen: true,
+  sampleRateToThb: 0.0013,
+  denominations: withUnit('ดอง', [
+    { id: 'n500000', value: 500000, kind: 'note', label: '500000', name: 'ธนบัตร 500,000 ดอง', short: '500,000 ดอง', hint: 'สีน้ำเงินอมเขียว · ใบใหญ่สุด', artwork: 'VND-500000' },
+    { id: 'n200000', value: 200000, kind: 'note', label: '200000', name: 'ธนบัตร 200,000 ดอง', short: '200,000 ดอง', hint: 'สีแดงอมน้ำตาล', artwork: 'VND-200000' },
+    { id: 'n100000', value: 100000, kind: 'note', label: '100000', name: 'ธนบัตร 100,000 ดอง', short: '100,000 ดอง', hint: 'สีเขียว', artwork: 'VND-100000' },
+    { id: 'n50000', value: 50000, kind: 'note', label: '50000', name: 'ธนบัตร 50,000 ดอง', short: '50,000 ดอง', hint: 'สีชมพูอมม่วง', artwork: 'VND-50000' },
+    { id: 'n20000', value: 20000, kind: 'note', label: '20000', name: 'ธนบัตร 20,000 ดอง', short: '20,000 ดอง', hint: 'สีฟ้า · ระวังสับสนกับ 500,000', artwork: 'VND-20000' },
+    { id: 'n10000', value: 10000, kind: 'note', label: '10000', name: 'ธนบัตร 10,000 ดอง', short: '10,000 ดอง', hint: 'สีเหลืองอมน้ำตาล', artwork: 'VND-10000' },
+    { id: 'n5000', value: 5000, kind: 'note', label: '5000', name: 'ธนบัตร 5,000 ดอง', short: '5,000 ดอง', hint: 'สีน้ำเงิน · ธนบัตรกระดาษ', artwork: 'VND-5000' },
+    { id: 'n2000', value: 2000, kind: 'note', label: '2000', name: 'ธนบัตร 2,000 ดอง', short: '2,000 ดอง', hint: 'สีน้ำตาลเทา · ธนบัตรกระดาษ', artwork: 'VND-2000' },
+    { id: 'n1000', value: 1000, kind: 'note', label: '1000', name: 'ธนบัตร 1,000 ดอง', short: '1,000 ดอง', hint: 'สีม่วงเทา · ธนบัตรกระดาษ', artwork: 'VND-1000' },
+    { id: 'n500', value: 500, kind: 'note', label: '500', name: 'ธนบัตร 500 ดอง', short: '500 ดอง', hint: 'สีชมพูแดง · ใบเล็กสุด', artwork: 'VND-500' },
+  ]),
+};
+
+export const CURRENCIES: Record<string, Currency> = { CNY, JPY, USD, SGD, VND };
+export const CURRENCY_LIST: Currency[] = [CNY, JPY, USD, SGD, VND];

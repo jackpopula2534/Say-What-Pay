@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 104" width="288" height="208">
+  <title>เวียดนาม</title>
+  <defs>
+    <clipPath id="VN-edge"><rect width="144" height="104" rx="22"/></clipPath>
+    <linearGradient id="VN-light" x1=".25" y1="0" x2=".55" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".12"/>
+      <stop offset=".44" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#131B41" stop-opacity=".07"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#VN-edge)">
+    <rect x="0" y="0" width="144" height="104" fill="#DC241E"/>
+    <path fill="#FFDE29" d="M72 19.5L79.41 42.3L103.38 42.3L83.99 56.4L91.4 79.2L72 65.11L52.6 79.2L60.01 56.4L40.62 42.3L64.59 42.3Z"/>
+    <rect width="144" height="104" fill="url(#VN-light)"/>
+    <rect x="1.5" y="1.5" width="141" height="101" rx="20.5" fill="none" stroke="#121B40" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>

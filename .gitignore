@@ -42,3 +42,6 @@ yarn-error.*
 
 # e2e
 e2e/.results/
+
+# Android build artifacts
+modules/offline-translator/android/build/

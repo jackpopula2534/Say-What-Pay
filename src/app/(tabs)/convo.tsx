@@ -2,11 +2,12 @@ import * as Speech from 'expo-speech';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Keyboard, Linking, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { ListenError, ListenHandle, listenerMode, startListening } from '../../core/listening';
+import { speak } from '../../core/tts';
 import { groupPhrases, PHRASE_GROUPS, PHRASES, Phrase, PhraseGroupId, searchPhrases } from '../../core/phrases';
 import { checkOfflineStatus, TranslateError, TranslateStatus, translateThai } from '../../core/translate';
 import { useStore } from '../../state/store';
-import { Button, Card, Icon, Screen, SoftCard, T } from '../../ui/kit';
-import { cardShadow, IconName, Theme, useTheme } from '../../ui/theme';
+import { Button, Card, Icon, Screen, SoftCard, T, PageTitle } from '../../ui/kit';
+import { cardShadow, IconName, Theme, useTheme, useLayout } from '../../ui/theme';
 
 const GROUP_ICON: Record<PhraseGroupId, IconName> = {
   shopping: 'bag',
@@ -68,6 +69,7 @@ function groupTone(t: Theme, id: PhraseGroupId): [string, string] {
  * - หรือเลือกจากประโยคสำเร็จรูปที่จัดหมวดหมู่ไว้พร้อมคำอ่านสะกดแบบไทย
  */
 export default function Convo() {
+  const { wide, expanded, gutter } = useLayout();
   const t = useTheme();
   const { currency } = useStore();
   const phrases = useMemo(() => PHRASES[currency.speechLang] ?? [], [currency.speechLang]);
@@ -118,8 +120,7 @@ export default function Convo() {
 
   const speakText = useCallback(
     (localText: string) => {
-      Speech.stop().catch(() => undefined);
-      Speech.speak(localText, { language: currency.speechLang, rate: 0.85 });
+      speak(localText, currency.speechLang, { rate: 0.85 });
     },
     [currency.speechLang],
   );
@@ -266,18 +267,8 @@ export default function Convo() {
       ? 'เครื่องนี้ยังไม่รองรับการแปลออฟไลน์สำหรับคู่นี้ (iOS ต้องเป็น iOS 18 ขึ้นไป) ยังใช้ประโยคสำเร็จรูปได้ครบ'
       : 'โหมดแปลประโยคอิสระออฟไลน์บนเครื่อง (iOS Translation / ML Kit) ใช้งานได้เมื่อรัน Development Build (npx expo run:ios หรือ run:android)';
 
-  return (
-    <Screen noHeader>
-      <ScrollView
-        contentContainerStyle={styles.wrap}
-        showsVerticalScrollIndicator={false}
-        keyboardShouldPersistTaps="handled">
-        <View style={styles.head}>
-          <T w={700} size={28} accessibilityRole="header">สนทนา</T>
-          <T w={600} size={14} color={t.ink2}>ไทย → {currency.languageTh}</T>
-        </View>
-
-        <SoftCard style={styles.hero}>
+  const heroNode = (
+        <SoftCard style={wide ? { ...styles.hero, minHeight: 320, padding: 28, gap: 10 } : styles.hero}>
           {translating ? (
             <View style={styles.translatingBox}>
               <ActivityIndicator color={t.brand} size="small" />
@@ -299,14 +290,14 @@ export default function Convo() {
                   </View>
                 )}
               </View>
-              <T w={700} size={32} accessibilityLanguage={currency.speechLang} style={{ lineHeight: 44 }}>{display.local}</T>
+              <T w={700} size={wide ? 48 : 32} accessibilityLanguage={currency.speechLang} style={{ lineHeight: wide ? 64 : 44 }}>{display.local}</T>
               {(display.readingTh || display.reading) && (
                 <View style={styles.readingBox}>
-                  {display.readingTh && <T w={600} size={17} color={displayTone[0]}>{display.readingTh}</T>}
+                  {display.readingTh && <T w={600} size={wide ? 22 : 17} color={displayTone[0]}>{display.readingTh}</T>}
                   {display.reading && <T size={13} color={t.ink3}>{display.reading}</T>}
                 </View>
               )}
-              <T w={600} size={16}>{display.th}</T>
+              <T w={600} size={wide ? 20 : 16}>{display.th}</T>
               <View style={styles.heroActions}>
                 <Button
                   kind="neutral"
@@ -341,6 +332,22 @@ export default function Convo() {
             </View>
           )}
         </SoftCard>
+  );
+
+  const body = (
+      <ScrollView
+        style={{ flex: 1 }}
+        contentContainerStyle={wide ? { gap: 14, paddingBottom: gutter } : styles.wrap}
+        showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled">
+        {!wide && (
+          <View style={styles.head}>
+            <T w={700} size={28} accessibilityRole="header">สนทนา</T>
+            <T w={600} size={14} color={t.ink2}>ไทย → {currency.languageTh}</T>
+          </View>
+        )}
+
+        {!wide && heroNode}
 
         <View style={styles.searchWrap}>
           <View
@@ -504,12 +511,12 @@ export default function Convo() {
             <ScrollView
               horizontal
               showsHorizontalScrollIndicator={false}
-              style={styles.filterScroll}
-              contentContainerStyle={styles.filterRow}
+              style={wide ? undefined : styles.filterScroll}
+              contentContainerStyle={wide ? { gap: 8, paddingVertical: 2 } : styles.filterRow}
               accessibilityRole="radiogroup">
               <Pressable
-                accessibilityRole="radio"
-                accessibilityState={{ selected: activeGroup === 'all' }}
+                accessibilityRole="radio" aria-checked={activeGroup === 'all'}
+                accessibilityState={{ checked: activeGroup === 'all' }}
                 onPress={() => setActiveGroup('all')}
                 style={[
                   styles.pill,
@@ -537,8 +544,8 @@ export default function Convo() {
                 return (
                   <Pressable
                     key={g.id}
-                    accessibilityRole="radio"
-                    accessibilityState={{ selected: on }}
+                    accessibilityRole="radio" aria-checked={on}
+                    accessibilityState={{ checked: on }}
                     onPress={() => setActiveGroup(g.id)}
                     style={[
                       styles.pill,
@@ -595,8 +602,25 @@ export default function Convo() {
           <T size={13} color={t.ink2}>{offlineNote}</T>
         </Card>
       </ScrollView>
-    </Screen>
   );
+
+  if (wide) {
+    return (
+      <Screen noHeader maxWidth={1280}>
+        <View style={{ paddingHorizontal: gutter, paddingTop: 12, paddingBottom: 8 }}>
+          <PageTitle title="สนทนา" subtitle={`ไทย → ${currency.languageTh} · แตะประโยค แล้วหันจอให้คู่สนทนาอ่าน`} />
+        </View>
+        <View style={{ flex: 1, flexDirection: 'row', gap: gutter, paddingHorizontal: gutter }}>
+          <View style={{ flex: 1 }}>{body}</View>
+          <ScrollView style={{ flex: expanded ? 1.1 : 0.95 }} contentContainerStyle={{ paddingBottom: gutter }} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+            {heroNode}
+          </ScrollView>
+        </View>
+      </Screen>
+    );
+  }
+
+  return <Screen noHeader>{body}</Screen>;
 }
 
 const styles = StyleSheet.create({

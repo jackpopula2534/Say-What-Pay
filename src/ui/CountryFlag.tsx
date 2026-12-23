@@ -10,6 +10,7 @@ const flags = {
   JP: require('../../assets/flags/JP.png'),
   US: require('../../assets/flags/US.png'),
   SG: require('../../assets/flags/SG.png'),
+  KR: require('../../assets/flags/KR.png'),
   VN: require('../../assets/flags/VN.png'),
 };
 

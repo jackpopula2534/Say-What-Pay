@@ -517,7 +517,128 @@ const sg: Phrase[] = [
   { id: 'accident', group: 'help', th: 'เกิดอุบัติเหตุ', local: 'There\'s been an accident.', reading: 'There\'s been an accident.', readingTh: 'แธร์ส-บีน-แอน-แอค-ซิ-เดนท์' },
 ];
 
-export const PHRASES: Record<string, Phrase[]> = { 'zh-CN': zh, 'ja-JP': ja, 'en-US': sg, 'en-SG': sg, 'vi-VN': vi };
+const ko: Phrase[] = [
+  // การซื้อของและจ่ายเงิน
+  { id: 'total', group: 'shopping', th: 'ทั้งหมดเท่าไร', local: '전부 얼마예요?', reading: 'Jeonbu eolmayeyo?', readingTh: 'ชอนบู ออลมาเยโย' },
+  { id: 'change', group: 'shopping', th: 'เงินทอนเท่าไร', local: '거스름돈이 얼마예요?', reading: 'Geoseureumdon-i eolmayeyo?', readingTh: 'คอซือรึมโดนี ออลมาเยโย' },
+  { id: 'cash', group: 'shopping', th: 'ขอจ่ายเป็นเงินสด', local: '현금으로 낼게요.', reading: 'Hyeongeumeuro naelgeyo.', readingTh: 'ฮยอนกือมือโร แนลเกโย' },
+  { id: 'tax', group: 'shopping', th: 'ราคานี้รวมภาษีแล้วหรือยัง', local: '세금이 포함된 가격인가요?', reading: 'Segeumi pohamdoen gagyeogingayo?', readingTh: 'เซกือมี โพฮัมดเวน คากยอกินกาโย' },
+  { id: 'discount', group: 'shopping', th: 'ลดราคาได้ไหม', local: '조금 깎아 주실 수 있어요?', reading: 'Jogeum kkakka jusil su isseoyo?', readingTh: 'โชกึม กักกา จูชิล ซู อิซซอโย' },
+  { id: 'bag', group: 'shopping', th: 'ขอถุงใส่ของหน่อย', local: '봉투 하나 주세요.', reading: 'Bongtu hana juseyo.', readingTh: 'พงทู ฮานา จูเซโย' },
+  { id: 'again', group: 'shopping', th: 'ช่วยพูดอีกครั้งได้ไหม', local: '다시 한번 말씀해 주세요.', reading: 'Dasi hanbeon malsseumhae juseyo.', readingTh: 'ทาชี ฮันบอน มัลซึมแฮ จูเซโย' },
+  { id: 'write', group: 'shopping', th: 'ช่วยเขียนราคาให้ดูหน่อย', local: '가격을 적어 주세요.', reading: 'Gagyeogeul jeogeo juseyo.', readingTh: 'คากยอกึล ชอกอ จูเซโย' },
+  { id: 'wrong', group: 'shopping', th: 'เงินทอนไม่ถูกต้อง', local: '거스름돈이 맞지 않아요.', reading: 'Geoseureumdon-i matji anayo.', readingTh: 'คอซือรึมโดนี มัดจี อานาโย' },
+  { id: 'credit_card', group: 'shopping', th: 'จ่ายด้วยบัตรได้ไหม', local: '카드로 결제해도 돼요?', reading: 'Kadeuro gyeoljehaedo dwaeyo?', readingTh: 'คาดือโร คยอลเจแฮโด ดแวโย' },
+  { id: 'receipt', group: 'shopping', th: 'ขอใบเสร็จด้วย', local: '영수증 주세요.', reading: 'Yeongsujeung juseyo.', readingTh: 'ยองซูจึง จูเซโย' },
+  { id: 'try_on', group: 'shopping', th: 'ลองได้ไหม', local: '입어 봐도 돼요?', reading: 'Ibeo bwado dwaeyo?', readingTh: 'อีบอ พวาโด ดแวโย' },
+  { id: 'other_size', group: 'shopping', th: 'มีไซส์อื่นไหม', local: '다른 사이즈 있어요?', reading: 'Dareun saijeu isseoyo?', readingTh: 'ทารึน ซาอีจือ อิซซอโย' },
+  { id: 'other_color', group: 'shopping', th: 'มีสีอื่นไหม', local: '다른 색상 있어요?', reading: 'Dareun saeksang isseoyo?', readingTh: 'ทารึน แซกซัง อิซซอโย' },
+  { id: 'return', group: 'shopping', th: 'คืนสินค้าได้ไหม', local: '반품할 수 있어요?', reading: 'Banpumhal su isseoyo?', readingTh: 'พันพุมฮัล ซู อิซซอโย' },
+  { id: 'too_expensive', group: 'shopping', th: 'แพงไป', local: '너무 비싸요.', reading: 'Neomu bissayo.', readingTh: 'นอมู พีซาโย' },
+  { id: 'gift_wrap', group: 'shopping', th: 'ห่อเป็นของขวัญได้ไหม', local: '선물 포장해 주실 수 있어요?', reading: 'Seonmul pojanghae jusil su isseoyo?', readingTh: 'ซอนมุล โพจังแฮ จูชิล ซู อิซซอโย' },
+  { id: 'genuine', group: 'shopping', th: 'ของแท้ไหม', local: '정품인가요?', reading: 'Jeongpumingayo?', readingTh: 'ชองพุมอินกาโย' },
+  { id: 'cheaper', group: 'shopping', th: 'มีถูกกว่านี้ไหม', local: '더 싼 거 있어요?', reading: 'Deo ssan geo isseoyo?', readingTh: 'ทอ ซัน คอ อิซซอโย' },
+
+  // การสั่งอาหารและเครื่องดื่ม
+  { id: 'menu', group: 'food', th: 'ขอเมนูหน่อย', local: '메뉴판 주세요.', reading: 'Menyupan juseyo.', readingTh: 'เมนยูพัน จูเซโย' },
+  { id: 'order_this', group: 'food', th: 'เอาอันนี้หนึ่งที่', local: '이거 하나 주세요.', reading: 'Igeo hana juseyo.', readingTh: 'อีกอ ฮานา จูเซโย' },
+  { id: 'no_spicy', group: 'food', th: 'ไม่ใส่เผ็ด', local: '맵지 않게 해 주세요.', reading: 'Maepji anke hae juseyo.', readingTh: 'แมบจี อันเค แฮ จูเซโย' },
+  { id: 'water', group: 'food', th: 'ขอน้ำเปล่าหน่อย', local: '물 좀 주세요.', reading: 'Mul jom juseyo.', readingTh: 'มุล จม จูเซโย' },
+  { id: 'ice', group: 'food', th: 'ขอน้ำแข็งหน่อย', local: '얼음 좀 주세요.', reading: 'Eoreum jom juseyo.', readingTh: 'ออรึม จม จูเซโย' },
+  { id: 'bill', group: 'food', th: 'เช็กบิลด้วย', local: '계산해 주세요.', reading: 'Gyesanhae juseyo.', readingTh: 'คเยซันแฮ จูเซโย' },
+  { id: 'delicious', group: 'food', th: 'อร่อยมาก', local: '정말 맛있어요.', reading: 'Jeongmal masisseoyo.', readingTh: 'ชองมัล มาชิซซอโย' },
+  { id: 'recommend', group: 'food', th: 'แนะนำอะไรดี', local: '뭐가 맛있어요?', reading: 'Mwoga masisseoyo?', readingTh: 'มวอกา มาชิซซอโย' },
+  { id: 'vegetarian', group: 'food', th: 'กินมังสวิรัติ', local: '저는 채식주의자예요.', reading: 'Jeoneun chaesikjuuijayeyo.', readingTh: 'ชอนึน แชชิกจูอีจาเยโย' },
+  { id: 'allergy', group: 'food', th: 'แพ้อาหารทะเล', local: '해산물 알레르기가 있어요.', reading: 'Haesanmul allereugiga isseoyo.', readingTh: 'แฮซันมุล อัลเลรึกีกา อิซซอโย' },
+  { id: 'takeaway', group: 'food', th: 'ห่อกลับบ้าน', local: '포장해 주세요.', reading: 'Pojanghae juseyo.', readingTh: 'โพจังแฮ จูเซโย' },
+  { id: 'more_rice', group: 'food', th: 'ขอข้าวเพิ่ม', local: '밥 좀 더 주세요.', reading: 'Bap jom deo juseyo.', readingTh: 'พับ จม ทอ จูเซโย' },
+  { id: 'chopsticks', group: 'food', th: 'ขอตะเกียบ', local: '젓가락 주세요.', reading: 'Jeotgarak juseyo.', readingTh: 'ช็อดการัก จูเซโย' },
+  { id: 'less_spicy', group: 'food', th: 'เผ็ดน้อยหน่อย', local: '덜 맵게 해 주세요.', reading: 'Deol maepge hae juseyo.', readingTh: 'ทอล แมบเก แฮ จูเซโย' },
+  { id: 'hot_drink', group: 'food', th: 'ขอร้อน', local: '따뜻한 걸로 주세요.', reading: 'Ttatteuthan geollo juseyo.', readingTh: 'ตาตึทัน คอลโล จูเซโย' },
+  { id: 'cold_drink', group: 'food', th: 'ขอเย็น', local: '차가운 걸로 주세요.', reading: 'Chagaun geollo juseyo.', readingTh: 'ชากาอุน คอลโล จูเซโย' },
+  { id: 'spoon_fork', group: 'food', th: 'ขอช้อนส้อม', local: '숟가락이랑 포크 주세요.', reading: 'Sutgaragirang pokeu juseyo.', readingTh: 'ซุดการากีรัง โพคึ จูเซโย' },
+  { id: 'tissue', group: 'food', th: 'ขอกระดาษทิชชู่', local: '휴지 주세요.', reading: 'Hyuji juseyo.', readingTh: 'ฮยูจี จูเซโย' },
+  { id: 'no_sugar', group: 'food', th: 'ไม่ใส่น้ำตาล', local: '설탕은 빼 주세요.', reading: 'Seoltangeun ppae juseyo.', readingTh: 'ซอลทังงึน แป จูเซโย' },
+  { id: 'beer', group: 'food', th: 'ขอเบียร์', local: '맥주 주세요.', reading: 'Maekju juseyo.', readingTh: 'แมกจู จูเซโย' },
+
+  // การเดินทางและถามทาง
+  { id: 'restroom', group: 'travel', th: 'ห้องน้ำอยู่ที่ไหน', local: '화장실이 어디예요?', reading: 'Hwajangsiri eodiyeyo?', readingTh: 'ฮวาจังชีรี ออดีเยโย' },
+  { id: 'station', group: 'travel', th: 'สถานีรถไฟใต้ดิน อยู่ที่ไหน', local: '지하철역이 어디예요?', reading: 'Jihacheollyeogi eodiyeyo?', readingTh: 'ชีฮาชอลยอกี ออดีเยโย' },
+  { id: 'where_this', group: 'travel', th: 'ที่นี่ไปยังไง', local: '여기 어떻게 가요?', reading: 'Yeogi eotteoke gayo?', readingTh: 'ยอกี ออตอเค คาโย' },
+  { id: 'fare', group: 'travel', th: 'ไปที่นี่เท่าไร', local: '여기까지 얼마예요?', reading: 'Yeogikkaji eolmayeyo?', readingTh: 'ยอกีกาจี ออลมาเยโย' },
+  { id: 'ticket', group: 'travel', th: 'ขอซื้อตั๋วหนึ่งใบ', local: '표 한 장 주세요.', reading: 'Pyo han jang juseyo.', readingTh: 'พโย ฮัน จัง จูเซโย' },
+  { id: 'how_far', group: 'travel', th: 'เดินไปไกลไหม', local: '걸어서 멀어요?', reading: 'Georeoseo meoreoyo?', readingTh: 'คอรอซอ มอรอโย' },
+  { id: 'taxi', group: 'travel', th: 'เรียกแท็กซี่ให้หน่อย', local: '택시 좀 불러 주세요.', reading: 'Taeksi jom bulleo juseyo.', readingTh: 'แท็กชี จม พุลลอ จูเซโย' },
+  { id: 'airport', group: 'travel', th: 'สนามบินอยู่ที่ไหน', local: '공항이 어디예요?', reading: 'Gonghangi eodiyeyo?', readingTh: 'คงฮังงี ออดีเยโย' },
+  { id: 'hotel', group: 'travel', th: 'โรงแรมอยู่ที่ไหน', local: '호텔이 어디예요?', reading: 'Hoteli eodiyeyo?', readingTh: 'โฮเทรี ออดีเยโย' },
+  { id: 'turn_left', group: 'travel', th: 'เลี้ยวซ้าย', local: '왼쪽으로 가세요.', reading: 'Oenjjogeuro gaseyo.', readingTh: 'เวนโจกือโร คาเซโย' },
+  { id: 'turn_right', group: 'travel', th: 'เลี้ยวขวา', local: '오른쪽으로 가세요.', reading: 'Oreunjjogeuro gaseyo.', readingTh: 'โอรึนโจกือโร คาเซโย' },
+  { id: 'wifi', group: 'travel', th: 'มี wifi ไหม', local: '와이파이 있어요?', reading: 'Waipai isseoyo?', readingTh: 'วาอีพาอี อิซซอโย' },
+  { id: 'go_straight', group: 'travel', th: 'ตรงไป', local: '쭉 가세요.', reading: 'Jjuk gaseyo.', readingTh: 'จุก คาเซโย' },
+  { id: 'stop_here', group: 'travel', th: 'จอดตรงนี้', local: '여기 세워 주세요.', reading: 'Yeogi sewo juseyo.', readingTh: 'ยอกี เซวอ จูเซโย' },
+  { id: 'take_photo', group: 'travel', th: 'ช่วยถ่ายรูปให้หน่อย', local: '사진 좀 찍어 주세요.', reading: 'Sajin jom jjigeo juseyo.', readingTh: 'ซาจิน จม จีกอ จูเซโย' },
+  { id: 'convenience_store', group: 'travel', th: 'ร้านสะดวกซื้ออยู่ไหน', local: '편의점이 어디예요?', reading: 'Pyeonuijeomi eodiyeyo?', readingTh: 'พยอนอีจอมี ออดีเยโย' },
+  { id: 'hospital', group: 'travel', th: 'โรงพยาบาลอยู่ที่ไหน', local: '병원이 어디예요?', reading: 'Byeongwoni eodiyeyo?', readingTh: 'พยองวอนี ออดีเยโย' },
+  { id: 'pharmacy', group: 'travel', th: 'ร้านขายยาอยู่ไหน', local: '약국이 어디예요?', reading: 'Yakgugi eodiyeyo?', readingTh: 'ยักกูกี ออดีเยโย' },
+  { id: 'police', group: 'travel', th: 'สถานีตำรวจอยู่ที่ไหน', local: '경찰서가 어디예요?', reading: 'Gyeongchalseoga eodiyeyo?', readingTh: 'คยองชัลซอกา ออดีเยโย' },
+  { id: 'atm', group: 'travel', th: 'ตู้ ATM อยู่ไหน', local: '현금 인출기가 어디예요?', reading: 'Hyeongeum inchulgiga eodiyeyo?', readingTh: 'ฮยอนกึม อินชุลกีกา ออดีเยโย' },
+
+  // การทักทายและทั่วไป
+  { id: 'hello', group: 'greeting', th: 'สวัสดี', local: '안녕하세요.', reading: 'Annyeonghaseyo.', readingTh: 'อันนยองฮาเซโย' },
+  { id: 'excuse', group: 'greeting', th: 'ขอโทษ / ขออนุญาต', local: '실례합니다.', reading: 'Sillyehamnida.', readingTh: 'ชิลเลฮัมนีดา' },
+  { id: 'thanks', group: 'greeting', th: 'ขอบคุณ', local: '감사합니다.', reading: 'Gamsahamnida.', readingTh: 'คัมซาฮัมนีดา' },
+  { id: 'no_problem', group: 'greeting', th: 'ไม่เป็นไร', local: '괜찮아요.', reading: 'Gwaenchanayo.', readingTh: 'แควนชานาโย' },
+  { id: 'no_speak', group: 'greeting', th: 'ฉันพูดภาษาเกาหลีได้นิดหน่อย', local: '한국어를 조금 할 수 있어요.', reading: 'Hangugeoreul jogeum hal su isseoyo.', readingTh: 'ฮันกูกอรึล โชกึม ฮัล ซู อิซซอโย' },
+  { id: 'understand', group: 'greeting', th: 'เข้าใจแล้ว', local: '알겠어요.', reading: 'Algesseoyo.', readingTh: 'อัลเกซซอโย' },
+  { id: 'not_understand', group: 'greeting', th: 'ไม่เข้าใจ', local: '잘 모르겠어요.', reading: 'Jal moreugesseoyo.', readingTh: 'ชัล โมรือเกซซอโย' },
+  { id: 'slow', group: 'greeting', th: 'ช่วยพูดช้าลงหน่อย', local: '천천히 말씀해 주세요.', reading: 'Cheoncheonhi malsseumhae juseyo.', readingTh: 'ชอนชอนฮี มัลซึมแฮ จูเซโย' },
+  { id: 'sorry', group: 'greeting', th: 'ขอโทษ', local: '죄송합니다.', reading: 'Joesonghamnida.', readingTh: 'ชเวซงฮัมนีดา' },
+  { id: 'goodbye', group: 'greeting', th: 'ลาก่อน', local: '안녕히 계세요.', reading: 'Annyeonghi gyeseyo.', readingTh: 'อันนยองฮี คเยเซโย' },
+  { id: 'nice_meet', group: 'greeting', th: 'ยินดีที่ได้รู้จัก', local: '만나서 반가워요.', reading: 'Mannaseo bangawoyo.', readingTh: 'มันนาซอ พันกาวอโย' },
+  { id: 'my_name', group: 'greeting', th: 'ฉันชื่อ...', local: '제 이름은…', reading: 'Je ireumeun…', readingTh: 'เช อีรือมึน…' },
+  { id: 'from_thailand', group: 'greeting', th: 'มาจากประเทศไทย', local: '태국에서 왔어요.', reading: 'Taegugeseo wasseoyo.', readingTh: 'แทกูเกซอ วาซซอโย' },
+  { id: 'please', group: 'greeting', th: 'ได้โปรด / กรุณา', local: '부탁드려요.', reading: 'Butakdeuryeoyo.', readingTh: 'พูทักดือรยอโย' },
+  { id: 'sorry_bother', group: 'greeting', th: 'ขอโทษที่รบกวน', local: '번거롭게 해서 죄송해요.', reading: 'Beongeoropge haeseo joesonghaeyo.', readingTh: 'พอนกอรบเก แฮซอ ชเวซงแฮโย' },
+  { id: 'emergency', group: 'greeting', th: 'ช่วยด้วย! (ฉุกเฉิน)', local: '살려 주세요!', reading: 'Sallyeo juseyo!', readingTh: 'ซัลลยอ จูเซโย' },
+
+  // คำชมและคำยกย่อง
+  { id: 'cute', group: 'compliment', th: 'น่ารัก', local: '귀여워요.', reading: 'Gwiyeowoyo.', readingTh: 'ควียอวอโย' },
+  { id: 'beautiful', group: 'compliment', th: 'สวย', local: '아름다워요.', reading: 'Areumdawoyo.', readingTh: 'อารึมดาวอโย' },
+  { id: 'handsome', group: 'compliment', th: 'หล่อ', local: '잘생겼어요.', reading: 'Jalsaenggyeosseoyo.', readingTh: 'ชัลแซงกยอซซอโย' },
+  { id: 'good_looking', group: 'compliment', th: 'ดูดี', local: '보기 좋아요.', reading: 'Bogi joayo.', readingTh: 'โพกี โชอาโย' },
+  { id: 'cool', group: 'compliment', th: 'เท่', local: '멋있어요.', reading: 'Meosisseoyo.', readingTh: 'มอชิซซอโย' },
+  { id: 'amazing', group: 'compliment', th: 'เยี่ยมมาก', local: '정말 대단해요!', reading: 'Jeongmal daedanhaeyo!', readingTh: 'ชองมัล แทดันแฮโย' },
+  { id: 'talented', group: 'compliment', th: 'เก่งมาก', local: '정말 잘하시네요.', reading: 'Jeongmal jalhasineyo.', readingTh: 'ชองมัล ชัลฮาชีเนโย' },
+  { id: 'kind', group: 'compliment', th: 'ใจดี', local: '친절하시네요.', reading: 'Chinjeolhasineyo.', readingTh: 'ชินจอลฮาชีเนโย' },
+  { id: 'stylish', group: 'compliment', th: 'แต่งตัวดี', local: '옷을 잘 입으시네요.', reading: 'Oseul jal ibeusineyo.', readingTh: 'โอซึล ชัล อีบือชีเนโย' },
+  { id: 'friendly', group: 'compliment', th: 'เป็นมิตร', local: '정말 친근해요.', reading: 'Jeongmal chingeunhaeyo.', readingTh: 'ชองมัล ชินกึนแฮโย' },
+  { id: 'smart', group: 'compliment', th: 'ฉลาดมาก', local: '정말 똑똑해요.', reading: 'Jeongmal ttokttokhaeyo.', readingTh: 'ชองมัล ตกตกแฮโย' },
+  { id: 'hardworking', group: 'compliment', th: 'ขยันมาก', local: '정말 부지런해요.', reading: 'Jeongmal bujireonhaeyo.', readingTh: 'ชองมัล พูจีรอนแฮโย' },
+  { id: 'warm', group: 'compliment', th: 'อบอุ่น', local: '마음이 따뜻해요.', reading: 'Maeumi ttatteuthaeyo.', readingTh: 'มาอือมี ตาตึแทโย' },
+  { id: 'fun', group: 'compliment', th: 'สนุกด้วย', local: '같이 있으면 재미있어요.', reading: 'Gachi isseumyeon jaemiisseoyo.', readingTh: 'คาชี อิซซือมยอน แชมีอิซซอโย' },
+
+  // ขอความช่วยเหลือ
+  { id: 'help_me', group: 'help', th: 'ช่วยด้วย', local: '도와주세요.', reading: 'Dowajuseyo.', readingTh: 'โทวาจูเซโย' },
+  { id: 'need_help', group: 'help', th: 'ฉันต้องการความช่วยเหลือ', local: '도움이 필요해요.', reading: 'Doumi piryohaeyo.', readingTh: 'โทอูมี พีรโยแฮโย' },
+  { id: 'can_help', group: 'help', th: 'ช่วยฉันหน่อยได้ไหม', local: '좀 도와주실 수 있나요?', reading: 'Jom dowajusil su innayo?', readingTh: 'จม โทวาจูชิล ซู อินนาโย' },
+  { id: 'lost_way', group: 'help', th: 'ฉันหลงทาง', local: '길을 잃었어요.', reading: 'Gireul ireosseoyo.', readingTh: 'คีรึล อีรอซซอโย' },
+  { id: 'lost_item', group: 'help', th: 'ฉันทำของหาย', local: '물건을 잃어버렸어요.', reading: 'Mulgeoneul ireobeoryeosseoyo.', readingTh: 'มุลกอนึล อีรอบอรยอซซอโย' },
+  { id: 'not_well', group: 'help', th: 'ฉันไม่สบาย', local: '몸이 안 좋아요.', reading: 'Momi an joayo.', readingTh: 'โมมี อัน โชอาโย' },
+  { id: 'call_ambulance', group: 'help', th: 'ช่วยเรียกรถพยาบาล', local: '구급차를 불러 주세요.', reading: 'Gugeupchareul bulleo juseyo.', readingTh: 'คูกึบชารึล พุลลอ จูเซโย' },
+  { id: 'call_police', group: 'help', th: 'ช่วยเรียกตำรวจ', local: '경찰을 불러 주세요.', reading: 'Gyeongchareul bulleo juseyo.', readingTh: 'คยองชารึล พุลลอ จูเซโย' },
+  { id: 'need_interpreter', group: 'help', th: 'ฉันต้องการล่าม', local: '통역사가 필요해요.', reading: 'Tongyeoksaga piryohaeyo.', readingTh: 'ทงยอกซากา พีรโยแฮโย' },
+  { id: 'translate_this', group: 'help', th: 'ช่วยแปลให้หน่อย', local: '이것 좀 번역해 주세요.', reading: 'Igeot jom beonyeokhae juseyo.', readingTh: 'อีก็อด จม พอนยอกแฮ จูเซโย' },
+  { id: 'write_down', group: 'help', th: 'ช่วยเขียนให้ดูหน่อย', local: '적어 주세요.', reading: 'Jeogeo juseyo.', readingTh: 'ชอกอ จูเซโย' },
+  { id: 'contact_embassy', group: 'help', th: 'ฉันต้องการติดต่อสถานทูต', local: '대사관에 연락하고 싶어요.', reading: 'Daesagwane yeollakhago sipeoyo.', readingTh: 'แทซากวาเน ยอลลักฮาโก ชีพอโย' },
+  { id: 'lost_passport', group: 'help', th: 'ฉันทำพาสปอร์ตหาย', local: '여권을 잃어버렸어요.', reading: 'Yeogwoneul ireobeoryeosseoyo.', readingTh: 'ยอกวอนึล อีรอบอรยอซซอโย' },
+  { id: 'lost_bag', group: 'help', th: 'ฉันทำกระเป๋าหาย', local: '가방을 잃어버렸어요.', reading: 'Gabangeul ireobeoryeosseoyo.', readingTh: 'คาบังงึล อีรอบอรยอซซอโย' },
+  { id: 'speak_thai', group: 'help', th: 'มีคนพูดภาษาไทยไหม', local: '태국어 하시는 분 계세요?', reading: 'Taegugeo hasineun bun gyeseyo?', readingTh: 'แทกูกอ ฮาชีนึน พุน คเยเซโย' },
+  { id: 'contact_for_me', group: 'help', th: 'ช่วยติดต่อให้หน่อย', local: '대신 연락해 주세요.', reading: 'Daesin yeollakhae juseyo.', readingTh: 'แทชิน ยอลลักแฮ จูเซโย' },
+  { id: 'stolen', group: 'help', th: 'ของฉันถูกขโมย', local: '물건을 도둑맞았어요.', reading: 'Mulgeoneul dodungmajasseoyo.', readingTh: 'มุลกอนึล โทดุงมาจาซซอโย' },
+  { id: 'accident', group: 'help', th: 'เกิดอุบัติเหตุ', local: '사고가 났어요.', reading: 'Sagoga nasseoyo.', readingTh: 'ซาโกกา นาซซอโย' },
+];
+
+export const PHRASES: Record<string, Phrase[]> = { 'zh-CN': zh, 'ja-JP': ja, 'ko-KR': ko, 'en-US': sg, 'en-SG': sg, 'vi-VN': vi };
 
 /** คำค้นหาและคำใกล้เคียงสำหรับแต่ละประโยค (ใช้ร่วมกันทุกภาษา) */
 const PHRASE_KEYWORDS: Record<string, string[]> = {
@@ -761,6 +882,8 @@ export function groupPhrases(phrases: Phrase[], activeGroup: PhraseGroupId | 'al
 /** ประโยคแจ้งเงินทอนไม่ถูกต้องพร้อมยอดที่ควรได้ */
 export function wrongChangeSentence(lang: string, amountText: string): string {
   if (lang === 'ja-JP') return `おつりが違います。${amountText}円のはずです。`;
+  if (lang === 'ko-KR') return `거스름돈이 맞지 않아요. ${amountText}원이어야 해요.`;
   if (lang === 'vi-VN') return `Tiền thối lại không đúng, phải là ${amountText} đồng.`;
+  if (lang.startsWith('en')) return `The change is not right. It should be ${amountText}.`;
   return `找的钱不对，应该是${amountText}元。`;
 }

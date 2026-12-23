@@ -1,4 +1,19 @@
-import { useColorScheme } from 'react-native';
+import { useColorScheme, useWindowDimensions } from 'react-native';
+
+/**
+ * เลย์เอาต์ตามความกว้างหน้าต่าง (ไม่ใช่ชนิดเครื่อง) เพื่อให้ถูกต้องทั้ง iPad แนวตั้ง แนวนอน Split View และ Stage Manager
+ *  - compact  (< 700)      : มือถือ และ iPad ที่ถูกแบ่งจอแคบ → คอลัมน์เดียว + แถบเมนูล่าง
+ *  - wide     (700–999)    : iPad แนวตั้ง → เมนูด้านข้างแบบไอคอน + เนื้อหาสองคอลัมน์
+ *  - expanded (>= 1000)    : iPad แนวนอน → เมนูด้านข้างแบบมีชื่อ + เนื้อหาสองคอลัมน์กว้าง
+ */
+export function useLayout() {
+  const { width, height } = useWindowDimensions();
+  const wide = width >= 700;
+  const expanded = width >= 1000;
+  const navWidth = !wide ? 0 : expanded ? 232 : 88;
+  const gutter = wide ? 28 : 20;
+  return { width, height, wide, expanded, landscape: width > height, navWidth, gutter, gap: wide ? 20 : 14 };
+}
 
 type Gradient = readonly [string, string, string];
 
@@ -71,6 +86,35 @@ export const ICONS = {
   grid: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
   search: 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4.2-4.2',
   heart: 'M12 21C12 21 4 14.5 4 9c0-3.3 2.7-6 6-6 1.6 0 3 .6 4 1.5A6 6 0 0 1 20 9c0 5.5-8 12-8 12z',
+  bed: 'M3 18V6M3 14h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6M7 11.5h.01',
+  tag: 'M3 12V4h8l10 10-8 8L3 12zM7.5 8.5h.01',
+  clip: 'M20 11.5l-8.2 8.2a5 5 0 0 1-7.1-7.1l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7l-8.5 8.5a1.7 1.7 0 0 1-2.4-2.4l7.8-7.8',
+  camera: 'M4 8h3l2-3h6l2 3h3v11H4V8zM12 10a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7z',
+  image: 'M4 5h16v14H4V5zM4 16l5-5 4 4 3-3 4 4M15.5 9h.01',
+  file: 'M7 3h7l5 5v13H7V3zM14 3v5h5M10 13h6M10 17h6',
+  locate: 'M12 2v3M12 19v3M2 12h3M19 12h3M12 6a6 6 0 1 0 0 12a6 6 0 0 0 0-12z',
+  cal: 'M5 6h14v14H5V6zM5 10h14M9 3v4M15 3v4',
+  more: 'M5 12h.01M12 12h.01M19 12h.01',
+  flag: 'M5 21V4h11l-2 4 2 4H5',
+  share: 'M12 15V3M8 7l4-4 4 4M5 12v8h14v-8',
+  eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6a3 3 0 0 0 0-6z',
+  rotate: 'M4 12a8 8 0 1 0 3-6.2M4 4v5h5',
+  swap: 'M4 8h14l-4-4M20 16H6l4 4',
+  del: 'M9 5h11v14H9l-6-7 6-7zM12 9l5 6M17 9l-5 6',
+  trash: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v6M14 11v6',
+  card: 'M3 6h18v12H3zM3 10h18',
+  star: 'M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z',
+  eyeOff: 'M3 3l18 18M10.6 5.2A9.7 9.7 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 3.9M6.5 6.6C3.7 8.5 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1.1M9.9 9.9a3 3 0 0 0 4.2 4.2',
+  type: 'M5 6V4h14v2M12 4v16M9 20h6',
+  chart: 'M5 20V10M12 20V4M19 20v-7',
+  layout: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
+  crop: 'M6 2v16h16M2 6h16v16',
+  glass: 'M5 4h14v16H5zM9 8l-2 2M12 8l-5 5',
+  up: 'M6 15l6-6 6 6',
+  list: 'M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01',
+  undo: 'M4 9h10a6 6 0 0 1 0 12H9M4 9l4-4M4 9l4 4',
+  zoomIn: 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4.2-4.2M11 8v6M8 11h6',
+  zoomOut: 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14zM20 20l-4.2-4.2M8 11h6',
 } as const;
 
 export type IconName = keyof typeof ICONS;

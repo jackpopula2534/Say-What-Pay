@@ -83,7 +83,9 @@ export function planPayment(amount: number, wallet: Counts, currency: Currency):
   if (!Number.isFinite(amount) || amount <= 0) return [];
   const total = totalOf(wallet, currency);
   if (amount > total) return [];
-  const unit = currency.denominations.map((d) => d.value).reduce(gcd);
+  // คิดจากเงินที่มีจริง เช่น กระเป๋าที่มีแต่ธนบัตรวอนไม่ต้องไล่ทีละ 1 วอน
+  const available = currency.denominations.filter((d) => (wallet[d.id] ?? 0) > 0);
+  const unit = available.map((d) => d.value).reduce(gcd);
   const target = Math.ceil(amount / unit);
   const options: PayOption[] = [];
   const seen = new Set<string>();
@@ -94,7 +96,9 @@ export function planPayment(amount: number, wallet: Counts, currency: Currency):
     options.push(option(kind, pieces, amount, currency));
   };
 
-  const all = reach(expand(wallet, currency.denominations), unit, total);
+  // ถ้าจ่ายเกินตั้งแต่ชิ้นใหญ่สุดขึ้นไป ยังหยิบออกได้อีกอย่างน้อยหนึ่งชิ้น
+  const cap = Math.ceil(amount) + available[0].value - 1;
+  const all = reach(expand(wallet, available), unit, Math.min(total, cap));
   for (let x = target; x <= all.size; x++) {
     if (all.best[x] >= 0) {
       add(x * unit === amount ? 'exact' : 'closest', all.trace(x));
@@ -102,15 +106,16 @@ export function planPayment(amount: number, wallet: Counts, currency: Currency):
     }
   }
 
-  const notes = currency.denominations.filter((d) => d.kind === 'note');
-  const single = [...notes].sort((a, b) => a.value - b.value).find((d) => d.value >= amount && (wallet[d.id] ?? 0) > 0);
+  const notes = available.filter((d) => d.kind === 'note');
+  const single = [...notes].sort((a, b) => a.value - b.value).find((d) => d.value >= amount);
   if (single) add('single', { [single.id]: 1 });
 
   const noteItems = expand(wallet, notes);
   const noteTotal = noteItems.reduce((s, d) => s + d.value, 0);
   if (noteTotal >= amount) {
-    const r = reach(noteItems, unit, noteTotal);
-    for (let x = target; x <= r.size; x++) {
+    const noteUnit = notes.map((d) => d.value).reduce(gcd);
+    const r = reach(noteItems, noteUnit, Math.min(noteTotal, cap));
+    for (let x = Math.ceil(amount / noteUnit); x <= r.size; x++) {
       if (r.best[x] >= 0) {
         add('notes', r.trace(x));
         break;
@@ -140,4 +145,40 @@ export function applyPayment(wallet: Counts, paidPieces: Counts, changeReceived:
   const change = breakdown(Math.max(0, changeReceived), currency);
   for (const id of Object.keys(change)) next[id] = (next[id] ?? 0) + change[id];
   return next;
+}
+
+/** รวมสองชุดเงิน (sign = -1 คือหักออก) ไม่ให้ติดลบ และตัดรายการที่เป็นศูนย์ทิ้ง */
+export function mergeCounts(a: Counts, b: Counts, sign: 1 | -1 = 1): Counts {
+  const out: Counts = { ...a };
+  for (const id of Object.keys(b)) out[id] = Math.max(0, (out[id] ?? 0) + sign * (b[id] ?? 0));
+  for (const id of Object.keys(out)) if (!out[id]) delete out[id];
+  return out;
+}
+
+/** ชุดเงินทอนของรายการ: ใช้ที่นับจริงถ้ามี ไม่งั้นประมาณจากยอดที่ได้รับ (รายการที่ยังรอทอนถือว่ายังไม่ได้อะไร) */
+export function changePiecesOf(entry: { changeReceived: number; changePieces?: Counts; changePending?: boolean }, currency: Currency): Counts {
+  if (entry.changePending) return {};
+  return entry.changePieces ?? breakdown(Math.max(0, entry.changeReceived), currency);
+}
+
+/** หักเงินที่จ่ายออกจากกระเป๋า แล้วบวกเงินทอนตามธนบัตร/เหรียญที่นับได้จริง */
+export function applyPaymentPieces(wallet: Counts, paidPieces: Counts, changePieces: Counts): Counts {
+  return mergeCounts(mergeCounts(wallet, paidPieces, -1), changePieces);
+}
+
+/** แก้เงินทอนย้อนหลัง: ถอนชุดเดิมออกจากกระเป๋า แล้วใส่ชุดใหม่ */
+export function replaceChange(wallet: Counts, oldPieces: Counts, newPieces: Counts): Counts {
+  return mergeCounts(mergeCounts(wallet, oldPieces, -1), newPieces);
+}
+
+/** ยอดเงินทอนที่ยังรอรับของสกุลเงินหนึ่ง */
+export function pendingChangeTotal(history: { currency: string; changeExpected: number; changePending?: boolean }[], code: string): number {
+  return history.reduce((sum, h) => (h.changePending && h.currency === code ? sum + h.changeExpected : sum), 0);
+}
+
+/** เทียบเงินทอนที่นับได้กับที่ควรได้ */
+export function changeDiff(received: number, expected: number): { state: 'none' | 'exact' | 'short' | 'over'; diff: number } {
+  if (received <= 0) return { state: 'none', diff: expected };
+  if (received === expected) return { state: 'exact', diff: 0 };
+  return received < expected ? { state: 'short', diff: expected - received } : { state: 'over', diff: received - expected };
 }

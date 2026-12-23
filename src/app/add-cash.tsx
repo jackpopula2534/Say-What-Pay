@@ -6,8 +6,8 @@ import { totalOf } from '../core/planner';
 import type { Counts } from '../core/types';
 import { useStore } from '../state/store';
 import { CashPreview } from '../ui/CashRow';
-import { Button, Card, IconButton, Screen, SoftCard, T } from '../ui/kit';
-import { useTheme } from '../ui/theme';
+import { Button, Card, IconButton, Screen, SoftCard, T, Grid, TwoPane } from '../ui/kit';
+import { useLayout, useTheme } from '../ui/theme';
 
 /** เพิ่มเงินสดที่เพิ่งแลกมา: ใส่ยอดที่แลก (ไม่บังคับ) แล้วนับธนบัตร/เหรียญทีละชนิด */
 export default function AddCash() {
@@ -26,9 +26,9 @@ export default function AddCash() {
     : diff < 0 ? `นับเกินยอดที่แลกมา ${currency.code} ${fmt(-diff, currency)}`
     : 'นับครบตรงกับยอดที่แลกมา';
 
-  return (
-    <Screen title="เพิ่มเงินสด" titleIcon="note">
-      <ScrollView contentContainerStyle={styles.wrap} keyboardShouldPersistTaps="handled">
+  const { wide, expanded } = useLayout();
+  const summary = (
+    <>
         <Card style={{ gap: 8 }}>
           <T size={14} color={t.ink2}>ยอดที่แลกมา ({currency.code})</T>
           <TextInput
@@ -47,8 +47,9 @@ export default function AddCash() {
           <T w={600} size={15} color={t.brand}>≈ THB {fmtThb(total, currency, rate)}</T>
           <T w={600} size={14} color={diff !== null && diff !== 0 ? t.amber : t.ink2} style={{ marginTop: 6 }} accessibilityLiveRegion="polite">{status}</T>
         </SoftCard>
-
-        {currency.denominations.map((d) => {
+    </>
+  );
+  const rows = currency.denominations.map((d) => {
           const n = add[d.id] ?? 0;
           return (
             <Card key={d.id} style={styles.row}>
@@ -70,8 +71,8 @@ export default function AddCash() {
               </View>
             </Card>
           );
-        })}
-
+        });
+  const confirm = (
         <Button
           label={total > 0 ? `เพิ่มเข้ากระเป๋า ${currency.code} ${fmt(total, currency)}` : 'เพิ่มเข้ากระเป๋า'}
           icon="check"
@@ -81,6 +82,40 @@ export default function AddCash() {
             router.back();
           }}
         />
+  );
+
+  if (wide) {
+    return (
+      <Screen title="เพิ่มเงินสด" titleIcon="note">
+        <TwoPane
+          leftWidth={expanded ? 360 : 300}
+          leftScroll={false}
+          left={
+            <>
+              {summary}
+              <View style={{ flex: 1 }} />
+              {confirm}
+            </>
+          }
+          right={
+            <>
+              <T w={600} size={14} color={t.ink3}>นับทีละชนิด แตะ +1 / +5 / +10 ตามจำนวนใบหรือเหรียญ</T>
+              <Grid columns={expanded ? 2 : 1} gap={12}>{rows}</Grid>
+            </>
+          }
+        />
+      </Screen>
+    );
+  }
+
+  return (
+    <Screen title="เพิ่มเงินสด" titleIcon="note">
+      <ScrollView contentContainerStyle={styles.wrap} keyboardShouldPersistTaps="handled">
+        {summary}
+
+        {rows}
+
+        {confirm}
       </ScrollView>
     </Screen>
   );

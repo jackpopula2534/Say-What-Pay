@@ -6,8 +6,8 @@ import { planPayment } from '../core/planner';
 import type { PayOption } from '../core/types';
 import { useStore } from '../state/store';
 import { CashStrip } from '../ui/CashRow';
-import { Button, Card, Screen, T } from '../ui/kit';
-import { cardShadow, useTheme } from '../ui/theme';
+import { Button, Card, Screen, T, TwoPane } from '../ui/kit';
+import { cardShadow, useLayout, useTheme } from '../ui/theme';
 
 export default function Alt() {
   const t = useTheme();
@@ -34,17 +34,16 @@ export default function Alt() {
     }
   };
 
-  return (
-    <Screen title="ทางเลือกการจ่าย" titleIcon="note">
-      <ScrollView contentContainerStyle={styles.wrap}>
-        <T size={15} color={t.ink2}>ยอด {currency.code} {fmt(amount, currency)} · คำนวณจากเงินในกระเป๋าคุณ</T>
+  const { wide, expanded } = useLayout();
+  const optionList = (
+    <>
         {options.map((o, i) => {
           const on = sel === o;
           return (
             <Pressable
               key={o.kind}
-              accessibilityRole="radio"
-              accessibilityState={{ selected: on }}
+              accessibilityRole="radio" aria-checked={on}
+              accessibilityState={{ checked: on }}
               onPress={() => setIndex(i)}
               style={[styles.option, { backgroundColor: t.s1, borderColor: on ? t.brand : 'transparent' }, !t.dark && cardShadow]}>
               <View style={[styles.radio, { borderColor: on ? t.brand : t.line }]}>{on && <View style={[styles.dot, { backgroundColor: t.brand }]} />}</View>
@@ -56,10 +55,14 @@ export default function Alt() {
             </Pressable>
           );
         })}
+    </>
+  );
+  const detail = (
+    <>
         {sel && (
           <Card style={{ gap: 12 }}>
             <T size={13} color={t.ink3}>ยื่นให้ผู้ขาย</T>
-            <CashStrip pieces={sel.pieces} currency={currency} />
+            <CashStrip pieces={sel.pieces} currency={currency} size={wide ? 'lg' : 'md'} />
             {sel.change > 0 ? (
               <>
                 <View style={{ height: 1, backgroundColor: t.line }} />
@@ -71,13 +74,57 @@ export default function Alt() {
                   </View>
                 </View>
                 <T size={13} color={t.ink3}>ตัวอย่างเงินทอน</T>
-                <CashStrip pieces={sel.changePieces} currency={currency} />
+                <CashStrip pieces={sel.changePieces} currency={currency} size={wide ? 'lg' : 'md'} />
               </>
             ) : (
               <T w={600} size={15} color={t.brand}>พอดี ไม่ต้องรอเงินทอน</T>
             )}
           </Card>
         )}
+    </>
+  );
+
+  // เปิดหน้านี้โดยไม่มีรายการที่กำลังจ่าย (เช่น เปิดจากลิงก์ตรงหรือรีเฟรช): ไม่แสดงผลลัพธ์ที่ไม่เป็นจริง พากลับหน้าหลัก
+  if (!session || amount <= 0) {
+    return (
+      <Screen title="ทางเลือกการจ่าย" maxWidth={640}>
+        <View style={{ padding: 20, gap: 12 }}>
+          <Card flat style={{ backgroundColor: t.s2 }}><T size={15} color={t.ink2}>ไม่พบยอดที่ต้องจ่าย กลับไปเริ่มจากหน้าหลักอีกครั้ง</T></Card>
+          <Button label="กลับหน้าหลัก" onPress={() => { router.dismissAll(); router.navigate('/'); }} />
+        </View>
+      </Screen>
+    );
+  }
+
+  if (wide) {
+    return (
+      <Screen title="ทางเลือกการจ่าย" titleIcon="note">
+        <TwoPane
+          leftWidth={expanded ? 400 : 310}
+          left={
+            <>
+              <T size={15} color={t.ink2}>ยอด {currency.code} {fmt(amount, currency)} · คำนวณจากเงินในกระเป๋าคุณ</T>
+              <View accessibilityRole="radiogroup" style={{ gap: 12 }}>{optionList}</View>
+            </>
+          }
+          rightScroll={false}
+          right={
+            <>
+              <ScrollView style={{ flex: 1 }} contentContainerStyle={{ gap: 12 }} showsVerticalScrollIndicator={false}>{detail}</ScrollView>
+              <Button label="ใช้วิธีนี้" disabled={!sel} onPress={use} />
+            </>
+          }
+        />
+      </Screen>
+    );
+  }
+
+  return (
+    <Screen title="ทางเลือกการจ่าย" titleIcon="note">
+      <ScrollView contentContainerStyle={styles.wrap}>
+        <T size={15} color={t.ink2}>ยอด {currency.code} {fmt(amount, currency)} · คำนวณจากเงินในกระเป๋าคุณ</T>
+        {optionList}
+        {detail}
         <Button label="ใช้วิธีนี้" disabled={!sel} onPress={use} />
       </ScrollView>
     </Screen>

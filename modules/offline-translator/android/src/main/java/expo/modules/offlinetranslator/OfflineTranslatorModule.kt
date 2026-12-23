@@ -91,6 +91,7 @@ class OfflineTranslatorModule : Module() {
       lower.startsWith("th") -> TranslateLanguage.THAI
       lower.startsWith("zh") -> TranslateLanguage.CHINESE
       lower.startsWith("ja") -> TranslateLanguage.JAPANESE
+      lower.startsWith("ko") -> TranslateLanguage.KOREAN
       lower.startsWith("vi") -> TranslateLanguage.VIETNAMESE
       lower.startsWith("en") -> TranslateLanguage.ENGLISH
       else -> null

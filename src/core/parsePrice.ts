@@ -1,3 +1,7 @@
+import { parsePriceJa } from './parsePriceJa';
+import { parsePriceKo } from './parsePriceKo';
+import { parsePriceVi } from './parsePriceVi';
+
 /**
  * แปลงประโยคบอกราคาภาษาจีน (ข้อความจากระบบ Speech-to-Text) เป็นจำนวนเงิน
  * เช่น "一共六十八块五。" → 68.50 หยวน
@@ -76,12 +80,10 @@ export function parsePrice(raw: string): ParsedPrice | null {
   return null;
 }
 
-import { parsePriceJa } from './parsePriceJa';
-import { parsePriceVi } from './parsePriceVi';
-
 /** เลือกตัวแปลราคาตามภาษาที่ฟัง (BCP 47) */
 export function parsePriceFor(lang: string, text: string): ParsedPrice | null {
   if (lang.startsWith('ja')) return parsePriceJa(text);
+  if (lang.startsWith('ko')) return parsePriceKo(text);
   if (lang.startsWith('vi')) return parsePriceVi(text);
   return parsePrice(text);
 }

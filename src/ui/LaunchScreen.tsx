@@ -2,11 +2,12 @@ import { LinearGradient } from 'expo-linear-gradient';
 import React, { useEffect, useRef } from 'react';
 import { AccessibilityInfo, Animated, Easing, Image, StyleSheet, Text, View } from 'react-native';
 import Svg, { Circle, Path } from 'react-native-svg';
+import { CURRENCY_LIST } from '../core/currencies';
 import { CountryFlag } from './CountryFlag';
 import { cardShadow, useTheme } from './theme';
 import { Wordmark } from './Wordmark';
 
-const FLAGS = ['CN', 'JP', 'US', 'SG', 'VN'] as const;
+const FLAGS = CURRENCY_LIST.map((currency) => currency.countryCode);
 
 interface LaunchScreenProps {
   /** เมื่อพร้อม (โหลดฟอนต์ + ข้อมูลกระเป๋าแล้ว) จะเริ่มเฟดออกแล้วเรียก onDone */
@@ -121,7 +122,7 @@ export function LaunchScreen({ ready, fontsLoaded, onDone }: LaunchScreenProps) 
         </Svg>
       </View>
 
-      {/* โลโก้ + Wordmark + ธง 5 ประเทศ */}
+      {/* โลโก้ + Wordmark + ธงประเทศที่รองรับ */}
       <Animated.View style={[styles.center, { transform: [{ scale }] }]}>
         <View style={styles.iconWrap}>
           <Animated.View

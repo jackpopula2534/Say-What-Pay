@@ -1,0 +1,2646 @@
+{
+ "results": {
+  "320x568/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "เพิ่มเงินสดที่แลกมา",
+     103,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "ใช้ไป THB 4,127.44 จากงบ 10,000"
+   ],
+   "offscreen": []
+  },
+  "320x568/trip-tab": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "ทริปหลัก · วันที่ 3 จาก 5"
+   ],
+   "offscreen": []
+  },
+  "320x568/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     199,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "อาหาร เครื่องดื่ม\n20",
+     285,
+     463
+    ]
+   ]
+  },
+  "320x568/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "งานแฟร์เซี่ยงไฮ้ (บริษัท)",
+    "ทริปโอซาก้า"
+   ],
+   "offscreen": []
+  },
+  "320x568/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/trip-new": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "หยวน · ประเทศที่เลือกในหน้าหลัก",
+    "22 ธ.ค. 2569",
+    "ยังไม่กำหนด"
+   ],
+   "offscreen": []
+  },
+  "320x568/entry": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "แม่แบบ",
+     42,
+     56
+    ],
+    [
+     "สติกเกอร์",
+     42,
+     56
+    ],
+    [
+     "รูป",
+     42,
+     56
+    ],
+    [
+     "ตัวอักษร",
+     42,
+     56
+    ],
+    [
+     "สรุป",
+     42,
+     56
+    ],
+    [
+     "ข้อความ",
+     42,
+     56
+    ],
+    [
+     "ขนาด",
+     42,
+     56
+    ],
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 1,
+   "clipped": [
+    "สติกเกอร์",
+    "เอเวอร์กรีน",
+    "โปสต์การ์ดหิมะ",
+    "เคานต์ดาวน์"
+   ],
+   "offscreen": [
+    [
+     "หลายรูป",
+     259,
+     334
+    ],
+    [
+     "แม่แบบ นีออน ใช้ 1 รูป",
+     280,
+     338
+    ]
+   ]
+  },
+  "320x568/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "320x568/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "เพิ่มเงินสดที่แลกมา",
+     103,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/trip-tab": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     239,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "อาหาร เครื่องดื่ม\n20",
+     285,
+     463
+    ]
+   ]
+  },
+  "375x812/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "งานแฟร์เซี่ยงไฮ้ (บริษัท)"
+   ],
+   "offscreen": []
+  },
+  "375x812/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "หยวน · ประเทศที่เลือกในหน้าหลัก"
+   ],
+   "offscreen": []
+  },
+  "375x812/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     175,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     81,
+     36
+    ],
+    [
+     "แท็ก ขนม",
+     70,
+     36
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     120,
+     36
+    ],
+    [
+     "แท็ก ของใช้",
+     82,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "แท็ก ของใช้",
+     331,
+     414
+    ]
+   ]
+  },
+  "375x812/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 1,
+   "clipped": [
+    "โปสต์การ์ดหิมะ"
+   ],
+   "offscreen": [
+    [
+     "แม่แบบ นีออน ใช้ 1 รูป",
+     328,
+     398
+    ]
+   ]
+  },
+  "375x812/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "375x812/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "390x844/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "เพิ่มเงินสดที่แลกมา",
+     103,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "n": 1,
+     "help": "Interactive controls must not be nested",
+     "sample": [
+      "<button aria-label=\"เปิดกระเป๋าเงินสด\" role=\"button\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" type=\"button\"> || Element has focusable descendants. Move them outside of the element, or remove them."
+     ]
+    }
+   ]
+  },
+  "390x844/trip-tab": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "390x844/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 1,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "390x844/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     254,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "อาหาร เครื่องดื่ม\n20",
+     285,
+     463
+    ]
+   ],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 7,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-10jnvle r-rs99b7 r-18u37iz r-1ey881g r-ur6pnr r-16lhzmz r-1 || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-10jnvle r-rs99b7 r-18u37iz r-1ey881g r-ur6pnr r-16lhzmz r-1 || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "390x844/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "งานแฟร์เซี่ยงไฮ้ (บริษัท)"
+   ],
+   "offscreen": [],
+   "axe": []
+  },
+  "390x844/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "390x844/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "help": "Scrollable region must have keyboard access",
+     "sample": [
+      "<div class=\"css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx\" style=\"flex: 1 1 0%;\"> || Element should have focusable content"
+     ]
+    }
+   ]
+  },
+  "390x844/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "หยวน · ประเทศที่เลือกในหน้าหลัก"
+   ],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 1,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"switch\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex-direction: row; align-items: center; gap: 12px; min-heigh || Required ARIA attribute not present: aria-checked"
+     ]
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "n": 1,
+     "help": "Form elements must have labels",
+     "sample": [
+      "<input role=\"switch\" class=\"r-30o5oe r-1p0dtai r-1pi2tsx r-1d2f490 r-crgep1 r-t60dpp r-u8s1d r-zchlnj r-ipm5af r-13qz1uu r-1ei5mc7\" type=\"ch || Element does not have an implicit (wrapped) <label>"
+     ]
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "n": 1,
+     "help": "Interactive controls must not be nested",
+     "sample": [
+      "<div role=\"switch\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex-direction: row; align-items: center; gap: 12px; min-heigh || Element has focusable descendants. Move them outside of the element, or remove them."
+     ]
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "n": 1,
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "sample": [
+      "<input role=\"switch\" class=\"r-30o5oe r-1p0dtai r-1pi2tsx r-1d2f490 r-crgep1 r-t60dpp r-u8s1d r-zchlnj r-ipm5af r-13qz1uu r-1ei5mc7\" type=\"ch || Target has insufficient size (40px by 20px, should be at least 24px by 24px)"
+     ]
+    }
+   ]
+  },
+  "390x844/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     190,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     81,
+     36
+    ],
+    [
+     "แท็ก ขนม",
+     70,
+     36
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     120,
+     36
+    ],
+    [
+     "แท็ก ของใช้",
+     82,
+     36
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "แท็ก ของใช้",
+     331,
+     414
+    ]
+   ],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 5,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div aria-label=\"อาหาร\" role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex: 1 1 0%; height: 68px; border-radius: 1 || Required ARIA attribute not present: aria-checked",
+      "<div aria-label=\"เดินทาง\" role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex: 1 1 0%; height: 68px; border-radius: || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "390x844/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 1,
+   "clipped": [
+    "โปสต์การ์ดหิมะ"
+   ],
+   "offscreen": [
+    [
+     "แม่แบบ นีออน ใช้ 1 รูป",
+     328,
+     398
+    ]
+   ],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 22,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"height: 36px; padding-right: 14px; padding-left: 14px; border-r || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"height: 36px; padding-right: 14px; padding-left: 14px; border-r || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "390x844/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 5,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-6ncur5 r-d045u9 r-18u37iz r-1ssbvtb r-1slz7xr\" style=\"backg || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-6ncur5 r-d045u9 r-18u37iz r-1ssbvtb r-1slz7xr\" style=\"backg || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "390x844/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "390x844/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "430x932/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "เพิ่มเงินสดที่แลกมา",
+     103,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/trip-tab": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 3,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     294,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "อาหาร เครื่องดื่ม\n20",
+     285,
+     463
+    ]
+   ]
+  },
+  "430x932/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     230,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     81,
+     36
+    ],
+    [
+     "แท็ก ขนม",
+     70,
+     36
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     120,
+     36
+    ],
+    [
+     "แท็ก ของใช้",
+     82,
+     36
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 1,
+   "clipped": [
+    "โปสต์การ์ดหิมะ"
+   ],
+   "offscreen": [
+    [
+     "แม่แบบ ความทรงจำ ใช้ 4 รูป",
+     406,
+     476
+    ]
+   ]
+  },
+  "430x932/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "430x932/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     218,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "ที่พัก",
+     718,
+     782
+    ],
+    [
+     "จบทริป",
+     675,
+     832
+    ]
+   ]
+  },
+  "768x1024/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     210,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "ทักทาย\n18",
+     753,
+     871
+    ]
+   ]
+  },
+  "768x1024/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "งานแฟร์เซี่ยงไฮ้ (บริษัท)"
+   ],
+   "offscreen": []
+  },
+  "768x1024/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     204,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [
+    [
+     "แท็ก ของใช้",
+     685,
+     771
+    ]
+   ]
+  },
+  "768x1024/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "แม่แบบ",
+     40,
+     56
+    ],
+    [
+     "สติกเกอร์",
+     40,
+     56
+    ],
+    [
+     "รูป",
+     40,
+     56
+    ],
+    [
+     "ตัวอักษร",
+     40,
+     56
+    ],
+    [
+     "สรุป",
+     40,
+     56
+    ],
+    [
+     "ข้อความ",
+     40,
+     56
+    ],
+    [
+     "ขนาด",
+     40,
+     56
+    ],
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 5,
+   "clipped": [
+    "สติกเกอร์"
+   ],
+   "offscreen": [
+    [
+     "หลายรูป",
+     699,
+     774
+    ]
+   ]
+  },
+  "768x1024/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 3,
+   "clipped": [],
+   "offscreen": []
+  },
+  "768x1024/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:24",
+    "CNY 1,004.00",
+    "ประโยคพร้อมใช้ ไทย → ภาษาจีนกลาง",
+    "วันที่ 3 จาก 5 · ใช้ไป THB 4,127.44"
+   ],
+   "offscreen": []
+  },
+  "1024x768/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     230,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:24"
+   ],
+   "offscreen": []
+  },
+  "1024x768/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:24"
+   ],
+   "offscreen": []
+  },
+  "1024x768/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     241,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ],
+    [
+     "ชม 14",
+     93,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:24"
+   ],
+   "offscreen": [
+    [
+     "ชม\n14",
+     1023,
+     1116
+    ]
+   ]
+  },
+  "1024x768/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     380,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 9,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 5,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1024x768/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1280x800/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:25"
+   ],
+   "offscreen": [],
+   "axe": []
+  },
+  "1280x800/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     486,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ],
+    [
+     "ช้อปปิ้ง",
+     78,
+     40
+    ],
+    [
+     "อื่น ๆ",
+     65,
+     40
+    ],
+    [
+     "แท็ก ของฝาก",
+     94,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:25"
+   ],
+   "offscreen": [
+    [
+     "แท็ก ของฝาก",
+     1193,
+     1287
+    ]
+   ],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 6,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-y47klf r-rs99b7 r-eu3ka r-1777fci r-3pj75a\" style=\"background-color:  || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-y47klf r-rs99b7 r-eu3ka r-1777fci r-3pj75a\" style=\"background-color:  || Required ARIA attribute not present: aria-checked"
+     ]
+    },
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "help": "Scrollable region must have keyboard access",
+     "sample": [
+      "<div class=\"css-g5y9jx r-150rngu r-eqz5dr r-11yh6sk r-1rnoaur r-agouwx r-2eszeu\" style=\"width: 420px; flex-grow: 0; flex-shrink: 0;\"> || Element should have focusable content"
+     ]
+    }
+   ]
+  },
+  "1280x800/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:25"
+   ],
+   "offscreen": [],
+   "axe": []
+  },
+  "1280x800/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     363,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ],
+    [
+     "ชม 14",
+     93,
+     42
+    ],
+    [
+     "ขอความช่วยเหลือ 18",
+     181,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:25"
+   ],
+   "offscreen": [
+    [
+     "ขอความช่วยเหลือ\n18",
+     1124,
+     1305
+    ]
+   ],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 7,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-10jnvle r-rs99b7 r-18u37iz r-1ey881g r-ur6pnr r-16lhzmz r-1 || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-10jnvle r-rs99b7 r-18u37iz r-1ey881g r-ur6pnr r-16lhzmz r-1 || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "1280x800/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "1280x800/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "1280x800/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "n": 1,
+     "help": "Scrollable region must have keyboard access",
+     "sample": [
+      "<div class=\"css-g5y9jx r-150rngu r-eqz5dr r-16y2uox r-1wbh5a2 r-11yh6sk r-1rnoaur r-agouwx\" style=\"flex: 1 1 0%;\"> || Element should have focusable content"
+     ]
+    }
+   ]
+  },
+  "1280x800/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 1,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"switch\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex-direction: row; align-items: center; gap: 12px; min-heigh || Required ARIA attribute not present: aria-checked"
+     ]
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "n": 1,
+     "help": "Form elements must have labels",
+     "sample": [
+      "<input role=\"switch\" class=\"r-30o5oe r-1p0dtai r-1pi2tsx r-1d2f490 r-crgep1 r-t60dpp r-u8s1d r-zchlnj r-ipm5af r-13qz1uu r-1ei5mc7\" type=\"ch || Element does not have an implicit (wrapped) <label>"
+     ]
+    },
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "n": 1,
+     "help": "Interactive controls must not be nested",
+     "sample": [
+      "<div role=\"switch\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex-direction: row; align-items: center; gap: 12px; min-heigh || Element has focusable descendants. Move them outside of the element, or remove them."
+     ]
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "n": 1,
+     "help": "All touch targets must be 24px large, or leave sufficient space",
+     "sample": [
+      "<input role=\"switch\" class=\"r-30o5oe r-1p0dtai r-1pi2tsx r-1d2f490 r-crgep1 r-t60dpp r-u8s1d r-zchlnj r-ipm5af r-13qz1uu r-1ei5mc7\" type=\"ch || Target has insufficient size (40px by 20px, should be at least 24px by 24px)"
+     ]
+    }
+   ]
+  },
+  "1280x800/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     476,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 5,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div aria-label=\"อาหาร\" role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex: 1 1 0%; height: 76px; border-radius: 1 || Required ARIA attribute not present: aria-checked",
+      "<div aria-label=\"เดินทาง\" role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"flex: 1 1 0%; height: 76px; border-radius: || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "1280x800/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 16,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 22,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"height: 36px; padding-right: 14px; padding-left: 14px; border-r || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73\" style=\"height: 36px; padding-right: 14px; padding-left: 14px; border-r || Required ARIA attribute not present: aria-checked"
+     ]
+    },
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "n": 3,
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "sample": [
+      "<div dir=\"auto\" class=\"css-146c3p1\" style=\"font-family: Mali_700Bold; font-size: 23.1818px; color: rgb(255, 255, 255); font-variant: tabular || Element has insufficient color contrast of 2.83 (foreground color: #ffffff, background color: #ff5fa2, font size: 17.4pt (23.1818px), font weight: normal). Expe",
+      "<div dir=\"auto\" class=\"css-146c3p1 r-dnmrzs r-1udh08x r-1udbk01 r-3s2u2q r-1iln25a\" style=\"font-family: Mali_600SemiBold; font-size: 11.3333 || Element has insufficient color contrast of 2.83 (foreground color: #ffffff, background color: #ff5fa2, font size: 8.5pt (11.3333px), font weight: normal). Expec"
+     ]
+    }
+   ]
+  },
+  "1280x800/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "n": 5,
+     "help": "Required ARIA attributes must be provided",
+     "sample": [
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-6ncur5 r-d045u9 r-18u37iz r-1ssbvtb r-1slz7xr\" style=\"backg || Required ARIA attribute not present: aria-checked",
+      "<div role=\"radio\" tabindex=\"0\" class=\"css-g5y9jx r-1loqt21 r-1otgn73 r-1awozwy r-6ncur5 r-d045u9 r-18u37iz r-1ssbvtb r-1slz7xr\" style=\"backg || Required ARIA attribute not present: aria-checked"
+     ]
+    }
+   ]
+  },
+  "1280x800/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 5,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "1280x800/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": [],
+   "axe": []
+  },
+  "1440x900/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1440x900/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     646,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ],
+    [
+     "ช้อปปิ้ง",
+     78,
+     40
+    ],
+    [
+     "อื่น ๆ",
+     65,
+     40
+    ],
+    [
+     "แท็ก ของฝาก",
+     94,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1440x900/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1440x900/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     439,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ],
+    [
+     "ชม 14",
+     93,
+     42
+    ],
+    [
+     "ขอความช่วยเหลือ 18",
+     181,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1440x900/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     476,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 16,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 5,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1440x900/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1920x1080/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     718,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ],
+    [
+     "ช้อปปิ้ง",
+     78,
+     40
+    ],
+    [
+     "อื่น ๆ",
+     65,
+     40
+    ],
+    [
+     "แท็ก ของฝาก",
+     94,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1920x1080/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1920x1080/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     474,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ],
+    [
+     "ชม 14",
+     93,
+     42
+    ],
+    [
+     "ขอความช่วยเหลือ 18",
+     181,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:26"
+   ],
+   "offscreen": []
+  },
+  "1920x1080/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     476,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 24,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 5,
+   "clipped": [],
+   "offscreen": []
+  },
+  "1920x1080/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/home": {
+   "overflowX": false,
+   "small": [
+    [
+     "ดูทั้งหมด",
+     55,
+     32
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:27"
+   ],
+   "offscreen": []
+  },
+  "2560x1440/trip-tab": {
+   "overflowX": false,
+   "small": [
+    [
+     "ค้นหาแท็ก สถานที่ หรือโน้ต",
+     718,
+     22
+    ],
+    [
+     "ทั้งหมด",
+     79,
+     40
+    ],
+    [
+     "อาหาร",
+     70,
+     40
+    ],
+    [
+     "เดินทาง",
+     81,
+     40
+    ],
+    [
+     "ที่พัก",
+     63,
+     40
+    ],
+    [
+     "ช้อปปิ้ง",
+     78,
+     40
+    ],
+    [
+     "อื่น ๆ",
+     65,
+     40
+    ],
+    [
+     "แท็ก ของฝาก",
+     94,
+     36
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:27"
+   ],
+   "offscreen": []
+  },
+  "2560x1440/wallet": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:27"
+   ],
+   "offscreen": []
+  },
+  "2560x1440/convo": {
+   "overflowX": false,
+   "small": [
+    [
+     "พิมพ์หรือพูดภาษาไทยเพื่อค้นหาหรือแปล",
+     474,
+     38
+    ],
+    [
+     "พูดภาษาไทยเพื่อแปลหรือค้นหา",
+     40,
+     40
+    ],
+    [
+     "ทั้งหมด 109",
+     130,
+     42
+    ],
+    [
+     "ซื้อของ 19",
+     120,
+     42
+    ],
+    [
+     "อาหาร เครื่องดื่ม 20",
+     178,
+     42
+    ],
+    [
+     "เดินทาง ถามทาง 20",
+     178,
+     42
+    ],
+    [
+     "ทักทาย 18",
+     118,
+     42
+    ],
+    [
+     "ชม 14",
+     93,
+     42
+    ],
+    [
+     "ขอความช่วยเหลือ 18",
+     181,
+     42
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [
+    "อัตราอ้างอิง 22 ธ.ค. 14:27"
+   ],
+   "offscreen": []
+  },
+  "2560x1440/trips": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/trips-hidden": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/trip": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/trip-new": {
+   "overflowX": false,
+   "small": [
+    [
+     "INPUT",
+     40,
+     20
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/entry": {
+   "overflowX": false,
+   "small": [
+    [
+     "ลบแท็ก ของฝาก",
+     28,
+     28
+    ],
+    [
+     "เพิ่มแท็ก",
+     476,
+     36
+    ],
+    [
+     "แท็ก เสื้อผ้า",
+     84,
+     40
+    ],
+    [
+     "แท็ก ขนม",
+     72,
+     40
+    ],
+    [
+     "แท็ก เครื่องสำอาง",
+     126,
+     40
+    ],
+    [
+     "แท็ก ของใช้",
+     85,
+     40
+    ],
+    [
+     "ลบไฟล์แนบนี้",
+     28,
+     28
+    ]
+   ],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/share": {
+   "overflowX": false,
+   "small": [
+    [
+     "ทั้งหมด",
+     72,
+     36
+    ],
+    [
+     "เทศกาล",
+     73,
+     36
+    ],
+    [
+     "รูปเดียว",
+     74,
+     36
+    ],
+    [
+     "หลายรูป",
+     75,
+     36
+    ]
+   ],
+   "tiny": 26,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/country": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/add-cash": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 5,
+   "clipped": [],
+   "offscreen": []
+  },
+  "2560x1440/listen": {
+   "overflowX": false,
+   "small": [],
+   "tiny": 0,
+   "clipped": [],
+   "offscreen": []
+  }
+ },
+ "errors": {}
+}

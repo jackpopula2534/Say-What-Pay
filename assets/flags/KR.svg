@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 104" width="288" height="208">
+  <title>เกาหลีใต้</title>
+  <defs>
+    <clipPath id="KR-edge"><rect width="144" height="104" rx="22"/></clipPath>
+    <linearGradient id="KR-light" x1=".25" y1="0" x2=".55" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".12"/>
+      <stop offset=".44" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#131B41" stop-opacity=".07"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#KR-edge)">
+    <rect x="0" y="0" width="144" height="104" fill="#FFFFFF"/>
+    <g transform="translate(72 52) rotate(33.69)">
+    <circle cx="0" cy="0" r="26" fill="#0047A0"/>
+    <path fill="#CD2E3A" d="M-26 0 A26 26 0 0 1 26 0 A13 13 0 0 0 0 0 A13 13 0 0 1 -26 0Z"/>
+    </g>
+    <g transform="translate(31 25) rotate(-56.31)">
+    <rect x="-14" y="-9" width="28" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="-2.3" width="28" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="4.4" width="28" height="4.6" fill="#16171A"/>
+    </g>
+    <g transform="translate(113 25) rotate(56.31)">
+    <rect x="-14" y="-9" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="-9" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="-2.3" width="28" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="4.4" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="4.4" width="12.5" height="4.6" fill="#16171A"/>
+    </g>
+    <g transform="translate(31 79) rotate(56.31)">
+    <rect x="-14" y="-9" width="28" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="-2.3" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="-2.3" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="4.4" width="28" height="4.6" fill="#16171A"/>
+    </g>
+    <g transform="translate(113 79) rotate(-56.31)">
+    <rect x="-14" y="-9" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="-9" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="-2.3" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="-2.3" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="-14" y="4.4" width="12.5" height="4.6" fill="#16171A"/>
+    <rect x="1.5" y="4.4" width="12.5" height="4.6" fill="#16171A"/>
+    </g>
+    <rect width="144" height="104" fill="url(#KR-light)"/>
+    <rect x="1.5" y="1.5" width="141" height="101" rx="20.5" fill="none" stroke="#121B40" stroke-opacity=".14" stroke-width="3"/>
+  </g>
+</svg>

@@ -69,16 +69,35 @@ function listenDevice(mod: NativeSpeech, lang: string, cb: ListenCallbacks): Lis
   let done = false;
   let last = '';
   let lastConfidence: number | undefined;
+  let started = false;
+  let timeout: ReturnType<typeof setTimeout> | null = null;
   const subs: Sub[] = [];
+
+  const clearTimer = () => {
+    if (timeout) {
+      clearTimeout(timeout);
+      timeout = null;
+    }
+  };
+
   const finish = (fn: () => void) => {
     if (done) return;
     done = true;
+    clearTimer();
     subs.forEach((s) => s.remove());
     fn();
   };
 
   subs.push(
+    mod.addListener('start', () => {
+      started = true;
+      // ตั้ง timeout 15 วินาที ถ้าไม่มี result หรือ error
+      timeout = setTimeout(() => {
+        if (!done) finish(() => cb.onError(last ? 'no-speech' : 'unavailable'));
+      }, 15000);
+    }),
     mod.addListener('result', (ev) => {
+      clearTimer(); // รีเซ็ต timeout เมื่อได้รับผลลัพธ์
       const best = ev?.results?.[0];
       if (!best?.transcript) return;
       last = best.transcript;
@@ -101,7 +120,21 @@ function listenDevice(mod: NativeSpeech, lang: string, cb: ListenCallbacks): Lis
       if (done) return;
       if (!p.granted) return finish(() => cb.onError('permission'));
       if (!mod.isRecognitionAvailable()) return finish(() => cb.onError('unavailable'));
-      mod.start({ lang, interimResults: true, continuous: false, maxAlternatives: 1 });
+      mod.start({
+        lang,
+        interimResults: true,
+        continuous: false,
+        maxAlternatives: 1,
+        // ใช้ Google TTS Recognition Service (ใช้ได้บน vivo)
+        androidRecognitionServicePackage: 'com.google.android.tts',
+        androidIntentOptions: {
+          EXTRA_PREFER_OFFLINE: false,
+        },
+      });
+      // ถ้าไม่ได้รับ 'start' event ใน 5 วินาที ถือว่าล้มเหลว
+      setTimeout(() => {
+        if (!started && !done) finish(() => cb.onError('unavailable'));
+      }, 5000);
     })
     .catch(() => finish(() => cb.onError('unavailable')));
 
@@ -112,6 +145,7 @@ function listenDevice(mod: NativeSpeech, lang: string, cb: ListenCallbacks): Lis
     cancel: () => {
       if (done) return;
       done = true;
+      clearTimer();
       subs.forEach((s) => s.remove());
       try {
         mod.abort();
@@ -125,6 +159,7 @@ function listenDevice(mod: NativeSpeech, lang: string, cb: ListenCallbacks): Lis
 const MOCK: Record<string, string[]> = {
   'zh-CN': ['一共六十八块五。', '二十五块。', '一共一百二十块。', '一共六十八块……？', '（听不清）'],
   'ja-JP': ['全部で1,280円になります。', '三百五十円です。', '2万5千円です。', '千二百……円？', '（聞き取れません）'],
+  'ko-KR': ['총 12,500원입니다.', '삼천오백 원이에요.', '2만 5천 원입니다.', '오천 원…?', '(잘 안 들려요)'],
   'vi-VN': ['Tổng cộng 65.000 đồng.', 'Năm mươi nghìn đồng.', 'Một trăm hai mươi nghìn.', 'Hai trăm nghìn……?', '(Không nghe rõ)'],
   'th-TH': ['ถามราคา', 'สวัสดี', 'ห้องน้ำอยู่ที่ไหน', 'ขอเมนูหน่อย', 'ไม่ใส่เผ็ด'],
 };

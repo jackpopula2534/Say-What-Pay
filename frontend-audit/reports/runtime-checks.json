@@ -1,0 +1,188 @@
+{
+ "dark_contrast": {
+  "home": [],
+  "trip-tab": [],
+  "wallet": [],
+  "convo": [],
+  "trips": [],
+  "trip-new": [],
+  "share": [],
+  "entry": []
+ },
+ "dark_errors": [],
+ "light_contrast": {
+  "home": [],
+  "trip-tab": [],
+  "wallet": [],
+  "convo": [],
+  "trips": [],
+  "trip-new": [],
+  "share": [],
+  "entry": [],
+  "add-cash": [],
+  "country": []
+ },
+ "keyboard_focus_home": [
+  [
+   "เปลี่ยนประเทศและสกุลเงิน ตอนนี",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "ทริปหลัก ทริปเซี่ยงไฮ้ วันที่ ",
+   "auto",
+   "1px",
+   "rgba(59, 79, 216, 0.07) 0px 6p"
+  ],
+  [
+   "เปิดกระเป๋าเงินสด",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "เพิ่มเงินสดที่แลกมา",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "แตะเพื่อฟังราคา",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "พิมพ์ยอดเอง",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "คุยกับผู้ขาย",
+   "auto",
+   "1px",
+   "none"
+  ],
+  [
+   "หน้าหลัก",
+   "auto",
+   "1px",
+   "none"
+  ]
+ ],
+ "perf_home": {
+  "fcp": 476,
+  "domContentLoaded": 128,
+  "load": 129,
+  "requests": 20,
+  "bytesByType": {
+   "js": 1627154,
+   "ico": 0,
+   "ttf": 844212,
+   "png": 299777,
+   "dev/v2/rate/CNY/THB": 0
+  },
+  "domNodes": 135
+ },
+ "perf_share": {
+  "fcp": 492,
+  "domContentLoaded": 132,
+  "load": 133,
+  "requests": 53,
+  "bytesByType": {
+   "js": 1718008,
+   "ico": 0,
+   "ttf": 2776320,
+   "png": 2975086,
+   "dev/v2/rate/CNY/THB": 0,
+   "jpg": 52371
+  },
+  "domNodes": 1496
+ },
+ "double_click_pay": {
+  "before": 7,
+  "after": 8,
+  "url": "http://127.0.0.1:8099/success",
+  "wallet": {
+   "n100": 6,
+   "n50": 1,
+   "n20": 3,
+   "n10": 4,
+   "c1": 4
+  }
+ },
+ "flow_errors": [],
+ "direct_url": {
+  "/result": {
+   "errors": [],
+   "text": "ยอดที่ต้องจ่าย | ใส่ยอดที่ต้องจ่าย | CNY | 0.00 | ≈ THB — | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | . | 0 | ถัดไป · ตรวจยอด"
+  },
+  "/cash": {
+   "errors": [],
+   "text": "หยิบเงินตามนี้ | CNY 0.00 | ≈ THB 0.00 | ไม่พบยอดที่ต้องจ่าย | กลับไปกรอกหรือฟังราคาใหม่อีกครั้ง | เ"
+  },
+  "/change": {
+   "errors": [],
+   "text": "ตรวจเงินทอน | ไม่พบรายการที่กำลังจ่าย | กลับหน้าหลัก"
+  },
+  "/success": {
+   "errors": [],
+   "text": "ชำระเงินเรียบร้อย | ข้าม | บันทึกรายละเอียด"
+  },
+  "/alt": {
+   "errors": [],
+   "text": "ทางเลือกการจ่าย | ยอด CNY 0.00 · คำนวณจากเงินในกระเป๋าคุณ | ใช้วิธีนี้"
+  },
+  "/entry?id=nope": {
+   "errors": [],
+   "text": "รายละเอียดรายการ | ไม่พบรายการนี้ อาจถูกลบไปแล้ว"
+  },
+  "/share": {
+   "errors": [],
+   "text": "แต่งรูปแชร์ทริป | แชร์ | ธ.ค. 2569 | ทริปของฉัน | TRIP TOTAL | THB 459.17 | ทริปของฉัน · 1 วัน · 1 ราย"
+  },
+  "/share?trip=nope": {
+   "errors": [],
+   "text": "แต่งรูปแชร์ทริป | แชร์ | ธ.ค. 2569 | ทริปของฉัน | TRIP TOTAL | THB 459.17 | ทริปของฉัน · 1 วัน · 1 ราย"
+  },
+  "/trip?id=nope": {
+   "errors": [],
+   "text": "สรุปทริป | ยังไม่จัดทริป | รายจ่ายที่ยังไม่ได้อยู่ในทริปใด เปิดรายการเพื่อย้ายเข้าทริปได้ | ใช้ไ"
+  },
+  "/nope-route": {
+   "errors": [],
+   "text": "Unmatched Route | Page could not be found. | http://127.0.0.1:8099/nope-route | Go back | • | Sitema"
+  }
+ },
+ "edge_first-run": {
+  "errors": [],
+  "home": "1 CNY = 5.1019 THB · อัตราอ้างอิง อัปเดต 22 ธ.ค. 14:30 | จีน | เริ่มทริปของคุณ | รายจ่ายจะบันทึกลงทริปให้เอง พร้อมสรุปยอด | เงินสดในกระเป๋า | CNY 0.00 | ≈ THB 0.00 | เพิ่มเงิ",
+  "stored": "{\"currencyCode\":\"CNY\",\"wallets\":{},\"rates\":{\"CNY\":{\"mode\":\"auto\",\"myRate\":4.75,\""
+ },
+ "edge_corrupt": {
+  "errors": [],
+  "home": "1 CNY = 5.1019 THB · อัตราอ้างอิง อัปเดต 22 ธ.ค. 14:30 | จีน | เริ่มทริปของคุณ | รายจ่ายจะบันทึกลงทริปให้เอง พร้อมสรุปยอด | เงินสดในกระเป๋า | CNY 0.00 | ≈ THB 0.00 | เพิ่มเงิ",
+  "stored": "{\"currencyCode\":\"CNY\",\"wallets\":{},\"rates\":{\"CNY\":{\"mode\":\"auto\",\"myRate\":4.75,\""
+ },
+ "edge_rate-fail": {
+  "errors": [
+   "c:Failed to load resource: net::ERR_FAILED"
+  ],
+  "home": "จีน | ยังดึงอัตราจริงไม่ได้ | 1 CNY = 4.75 THB · ค่าตัวอย่าง ยังดึงอัตราจริงไม่ได้ ยอดเงินบาทอาจคลาดเคลื่อน ส่วนการคำนวณเงินและภาพเงินใช้ได้ปกติ | ทริปเซี่ยงไฮ้ | วันที"
+ },
+ "edge_rate-bad": {
+  "errors": [],
+  "home": "จีน | ยังดึงอัตราจริงไม่ได้ | 1 CNY = 4.75 THB · ค่าตัวอย่าง ยังดึงอัตราจริงไม่ได้ ยอดเงินบาทอาจคลาดเคลื่อน ส่วนการคำนวณเงินและภาพเงินใช้ได้ปกติ | ทริปเซี่ยงไฮ้ | วันที"
+ },
+ "edge_long_320": {
+  "errors": [],
+  "overflowX": false
+ },
+ "edge_long_390": {
+  "errors": [],
+  "overflowX": false
+ },
+ "landscape_errors": []
+}

@@ -91,6 +91,9 @@ public class OfflineTranslatorModule: Module {
     if lower.hasPrefix("ja") {
       return "ja"
     }
+    if lower.hasPrefix("ko") {
+      return "ko"
+    }
     if lower.hasPrefix("vi") {
       return "vi"
     }

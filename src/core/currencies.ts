@@ -133,5 +133,31 @@ export const VND: Currency = {
   ]),
 };
 
-export const CURRENCIES: Record<string, Currency> = { CNY, JPY, USD, SGD, VND };
-export const CURRENCY_LIST: Currency[] = [CNY, JPY, USD, SGD, VND];
+export const KRW: Currency = {
+  code: 'KRW',
+  nameTh: 'เกาหลีใต้',
+  symbol: '₩',
+  countryCode: 'KR',
+  unitTh: 'วอน',
+  minorPerUnit: 1,
+  decimals: 0,
+  speechLang: 'ko-KR',
+  languageTh: 'ภาษาเกาหลี',
+  canListen: true,
+  sampleRateToThb: 0.0255,
+  denominations: withUnit('วอน', [
+    { id: 'n50000', value: 50000, kind: 'note', label: '50000', name: 'ธนบัตร 50,000 วอน', short: '50,000 วอน', hint: 'สีเหลืองทอง · ชินซาอิมดัง', artwork: 'KRW-50000' },
+    { id: 'n10000', value: 10000, kind: 'note', label: '10000', name: 'ธนบัตร 10,000 วอน', short: '10,000 วอน', hint: 'สีเขียว · พระเจ้าเซจงมหาราช', artwork: 'KRW-10000' },
+    { id: 'n5000', value: 5000, kind: 'note', label: '5000', name: 'ธนบัตร 5,000 วอน', short: '5,000 วอน', hint: 'สีส้มแดง · อีอี', artwork: 'KRW-5000' },
+    { id: 'n1000', value: 1000, kind: 'note', label: '1000', name: 'ธนบัตร 1,000 วอน', short: '1,000 วอน', hint: 'สีฟ้า · อีฮวัง', artwork: 'KRW-1000' },
+    { id: 'c500', value: 500, kind: 'coin', label: '500', name: 'เหรียญ 500 วอน', short: '500 วอน', hint: 'สีเงิน · นกกระเรียน', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c100', value: 100, kind: 'coin', label: '100', name: 'เหรียญ 100 วอน', short: '100 วอน', hint: 'สีเงิน · พลเรือเอกอีซุนชิน', colors: ['#FAFBFC', '#CDD1D8', '#8F96A1'], ink: '#363C48' },
+    { id: 'c50', value: 50, kind: 'coin', label: '50', name: 'เหรียญ 50 วอน', short: '50 วอน', hint: 'สีเงิน · รวงข้าว', colors: ['#F8F8F1', '#D1D1C5', '#99998F'], ink: '#42433F' },
+    { id: 'c10', value: 10, kind: 'coin', label: '10', name: 'เหรียญ 10 วอน', short: '10 วอน', hint: 'สีทองแดง · เจดีย์ทาโบ', colors: ['#F6D2B5', '#CE8F5E', '#8A5429'], ink: '#4A2A10' },
+    { id: 'c5', value: 5, kind: 'coin', label: '5', name: 'เหรียญ 5 วอน', short: '5 วอน', hint: 'สีทอง · เรือเต่า · พบได้น้อย', colors: ['#FFE7A6', '#EBBE4E', '#A57A1C'], ink: '#4C360A' },
+    { id: 'c1', value: 1, kind: 'coin', label: '1', name: 'เหรียญ 1 วอน', short: '1 วอน', hint: 'สีเงิน · ดอกมูกุงฮวา · พบได้น้อย', colors: ['#FFFFFF', '#E3E6EA', '#B4BAC2'], ink: '#4A505A' },
+  ]),
+};
+
+export const CURRENCIES: Record<string, Currency> = { CNY, JPY, USD, SGD, VND, KRW };
+export const CURRENCY_LIST: Currency[] = [CNY, JPY, USD, SGD, VND, KRW];

@@ -21,7 +21,7 @@ export interface Currency {
   code: string;
   nameTh: string;
   symbol: string;
-  countryCode: 'CN' | 'JP' | 'US' | 'SG' | 'VN';
+  countryCode: 'CN' | 'JP' | 'US' | 'SG' | 'VN' | 'KR';
   unitTh: string; // หยวน
   subUnitTh?: string; // เจี่ยว (ถ้ามีหน่วยย่อย)
   minorPerUnit: number; // 100
@@ -49,7 +49,40 @@ export interface PayOption {
   changePieces: Counts;
 }
 
-export type Category = 'food' | 'transport' | 'shopping' | 'other';
+export type Category = 'food' | 'transport' | 'lodging' | 'shopping' | 'other';
+
+/** สถานที่ที่จ่ายเงิน: ชื่อที่แสดง + พิกัด (ถ้ามี) */
+export interface Place {
+  name: string;
+  detail?: string;
+  lat?: number;
+  lng?: number;
+  /** บันทึกตอนออฟไลน์: มีแค่พิกัด รอเติมชื่อสถานที่เมื่อมีเน็ต */
+  pending?: boolean;
+}
+
+/** ไฟล์แนบของรายจ่าย เก็บเป็นชื่อไฟล์ในโฟลเดอร์ attachments ของแอป (ไม่เก็บ path เต็ม เพราะ path ของแอปเปลี่ยนได้เมื่ออัปเดต) */
+export interface Attachment {
+  id: string;
+  file: string;
+  kind: 'image' | 'pdf';
+  name?: string;
+}
+
+export interface Trip {
+  id: string;
+  name: string;
+  /** สกุลเงินหลักของทริป */
+  currency: string;
+  startAt: number;
+  endAt?: number;
+  budgetThb?: number;
+  /** เวลาที่กดจบทริป (ทริปที่จบแล้วไม่รับรายจ่ายใหม่) */
+  endedAt?: number;
+  /** เวลาที่ซ่อนทริป (ทริปที่ซ่อนไม่แสดงในรายการและตัวเลือก แต่รายจ่ายยังอยู่ครบ) */
+  hiddenAt?: number;
+  createdAt: number;
+}
 
 export interface HistoryEntry {
   id: string;
@@ -59,7 +92,19 @@ export interface HistoryEntry {
   paid: number;
   changeExpected: number;
   changeReceived: number;
+  /** ชุดเงินที่หยิบจ่าย (รายการเก่าไม่มี) */
+  paidPieces?: Counts;
+  /** ธนบัตร/เหรียญที่ได้รับทอนจริงตามที่นับ (ไม่มี = แอปประมาณเป็นชุดชิ้นน้อยสุด) */
+  changePieces?: Counts;
+  /** ยังไม่ได้รับเงินทอน: กระเป๋ายังไม่ถูกบวกเงินทอนจนกว่าจะยืนยัน */
+  changePending?: boolean;
   rate: number;
   category: Category;
   heard?: string;
+  tags?: string[];
+  note?: string;
+  place?: Place;
+  attachments?: Attachment[];
+  /** ทริปที่รายจ่ายนี้อยู่ (ไม่มี = ยังไม่จัดทริป) */
+  tripId?: string;
 }

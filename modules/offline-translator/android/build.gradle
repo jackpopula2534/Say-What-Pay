@@ -11,7 +11,11 @@ useExpoPublishing()
 
 android {
   namespace "expo.modules.offlinetranslator"
+  compileSdk 37
+
   defaultConfig {
+    minSdk 24
+    targetSdk 36
     versionCode 1
     versionName "1.0.0"
   }

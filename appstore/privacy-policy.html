@@ -74,16 +74,18 @@
         </div>
 
         <h1>นโยบายความเป็นส่วนตัว</h1>
-        <p class="subtitle">Say What Pay | อัปเดตล่าสุด: 21 ธันวาคม 2026</p>
+        <p class="subtitle">Say What Pay | อัปเดตล่าสุด: 22 ธันวาคม 2026</p>
 
         <div class="highlight">
-            <strong>สรุปสั้นๆ:</strong> Say What Pay ไม่เก็บข้อมูลส่วนตัวของคุณ ไม่ส่งข้อมูลไปเซิร์ฟเวอร์ภายนอก ทุกอย่างทำงานบนเครื่องของคุณเท่านั้น
+            <strong>สรุปสั้นๆ:</strong> Say What Pay ไม่มีบัญชีผู้ใช้และไม่มีเซิร์ฟเวอร์ของเราเอง ข้อมูลรายจ่าย ทริป รูป และกระเป๋าเงินเก็บอยู่ในเครื่องของคุณเท่านั้น แอปต่ออินเทอร์เน็ตเพียงเพื่อดึงอัตราแลกเปลี่ยน และใช้บริการของ Apple ในการรู้จำเสียงและหาชื่อสถานที่
         </div>
 
         <h2>1. ข้อมูลที่เราเก็บ</h2>
         <p>Say What Pay <strong>ไม่เก็บรวบรวม</strong> ข้อมูลส่วนบุคคลใดๆ ของคุณ</p>
         <ul>
-            <li><strong>เสียงพูด:</strong> ประมวลผลบนเครื่องของคุณเท่านั้น ไม่ถูกบันทึกหรือส่งไปที่ใด</li>
+            <li><strong>เสียงพูด:</strong> แอปไม่บันทึกเสียงและไม่ส่งเสียงมาหาเรา การแปลงเสียงเป็นข้อความทำโดยระบบรู้จำเสียงของ Apple (ดูข้อ 2)</li>
+            <li><strong>รูปและไฟล์แนบ:</strong> รูปบิล สลิป และรูปแชร์ทริปที่คุณเลือกหรือถ่าย เก็บไว้ในเครื่องของคุณเท่านั้น</li>
+            <li><strong>ตำแหน่ง:</strong> ใช้เฉพาะเมื่อคุณกดเพิ่มสถานที่ให้รายจ่าย และเก็บไว้ในเครื่องของคุณเท่านั้น (ดูข้อ 3)</li>
             <li><strong>ประวัติการใช้จ่าย:</strong> เก็บไว้ในเครื่องของคุณเท่านั้น</li>
             <li><strong>การตั้งค่ากระเป๋าเงิน:</strong> เก็บไว้ในเครื่องของคุณเท่านั้น</li>
         </ul>
@@ -94,20 +96,25 @@
             <li>ฟังราคาที่ผู้ขายพูด และแปลงเป็นตัวเลข</li>
             <li>รับเสียงพูดภาษาไทยเพื่อแปลเป็นภาษาท้องถิ่น</li>
         </ul>
-        <p>เสียงของคุณถูกประมวลผลโดย Apple Speech Recognition บนเครื่องของคุณ และไม่ถูกส่งไปยังเซิร์ฟเวอร์ของเรา</p>
+        <p>เสียงถูกแปลงเป็นข้อความโดย Apple Speech Recognition สำหรับบางภาษาหรือบางรุ่นของเครื่อง Apple อาจส่งเสียงไปประมวลผลบนเซิร์ฟเวอร์ของ Apple ตามนโยบายความเป็นส่วนตัวของ Apple เสียงของคุณไม่ถูกส่งมาหาเรา และแอปไม่เก็บไฟล์เสียงไว้</p>
 
-        <h2>3. การแปลภาษาออฟไลน์</h2>
-        <p>การแปลภาษาใช้ iOS Translation Framework ซึ่งทำงานบนเครื่องของคุณโดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต</p>
+        <h2>3. กล้อง คลังรูปภาพ และตำแหน่ง</h2>
+        <ul>
+            <li><strong>กล้องและคลังรูปภาพ:</strong> ใช้เมื่อคุณเลือกแนบรูปบิลหรือสลิป เลือกรูปสำหรับรูปแชร์ทริป หรือบันทึกรูปแชร์ลงเครื่อง รูปไม่ถูกอัปโหลดไปที่ใด เว้นแต่คุณเลือกแชร์เองผ่านหน้าแชร์ของระบบ</li>
+            <li><strong>ตำแหน่ง:</strong> ใช้เฉพาะขณะใช้งานแอปและเมื่อคุณกดเพิ่มสถานที่ พิกัดถูกส่งให้บริการแผนที่ของ Apple เพื่อหาชื่อสถานที่ แล้วเก็บไว้กับรายจ่ายในเครื่องของคุณ</li>
+        </ul>
+        <p>การแปลประโยคอิสระใช้ Translation framework ของ Apple ซึ่งทำงานบนเครื่อง (iOS 18 ขึ้นไป และต้องดาวน์โหลดชุดภาษาก่อน)</p>
 
         <h2>4. อัตราแลกเปลี่ยน</h2>
-        <p>แอปดึงอัตราแลกเปลี่ยนจาก Exchange Rates API แต่ไม่ส่งข้อมูลส่วนตัวใดๆ ของคุณไป</p>
+        <p>แอปดึงอัตราแลกเปลี่ยนจากบริการ Frankfurter (api.frankfurter.dev) โดยส่งเพียงรหัสสกุลเงินที่ต้องการ ไม่มีข้อมูลส่วนตัวของคุณ ผู้ให้บริการอาจเห็นหมายเลข IP ของคุณเช่นเดียวกับการเปิดเว็บไซต์ทั่วไป</p>
 
         <h2>5. ไม่มีการติดตาม</h2>
         <p>Say What Pay:</p>
         <ul>
             <li>ไม่ใช้ analytics หรือ tracking</li>
             <li>ไม่มีโฆษณา</li>
-            <li>ไม่แชร์ข้อมูลกับบุคคลที่สาม</li>
+            <li>ไม่ขายหรือแชร์ข้อมูลของคุณกับบุคคลที่สาม</li>
+            <li>ลบแอปเมื่อใด ข้อมูลทั้งหมดในแอปจะถูกลบไปด้วย</li>
         </ul>
 
         <h2>6. ติดต่อเรา</h2>
@@ -117,16 +124,18 @@
         <hr style="margin: 40px 0; border: none; border-top: 1px solid #eee;">
 
         <h1 id="english">Privacy Policy</h1>
-        <p class="subtitle">Say What Pay | Last updated: December 21, 2026</p>
+        <p class="subtitle">Say What Pay | Last updated: December 22, 2026</p>
 
         <div class="highlight">
-            <strong>TL;DR:</strong> Say What Pay does not collect your personal data. Nothing is sent to external servers. Everything works on your device only.
+            <strong>TL;DR:</strong> Say What Pay has no user accounts and no servers of its own. Your expenses, trips, photos and wallet stay on your device. The app goes online only to fetch exchange rates, and it uses Apple services for speech recognition and place names.
         </div>
 
         <h2>1. Data We Collect</h2>
         <p>Say What Pay does <strong>NOT collect</strong> any personal information.</p>
         <ul>
-            <li><strong>Voice:</strong> Processed on-device only. Never recorded or transmitted.</li>
+            <li><strong>Voice:</strong> The app does not record audio or send it to us. Speech is turned into text by Apple's speech recognition (see section 2).</li>
+            <li><strong>Photos and attachments:</strong> Receipt photos and trip share images you pick or take are stored on your device only.</li>
+            <li><strong>Location:</strong> Used only when you add a place to an expense, and stored on your device only (see section 3).</li>
             <li><strong>Spending history:</strong> Stored locally on your device only.</li>
             <li><strong>Wallet settings:</strong> Stored locally on your device only.</li>
         </ul>
@@ -137,20 +146,25 @@
             <li>Listen to prices spoken by vendors and convert them to numbers</li>
             <li>Accept Thai speech for translation to local languages</li>
         </ul>
-        <p>Your voice is processed by Apple Speech Recognition on your device and is not sent to our servers.</p>
+        <p>Speech is turned into text by Apple Speech Recognition. For some languages or devices, Apple may process the audio on its own servers under Apple's privacy policy. Your voice is never sent to us and the app keeps no audio files.</p>
 
-        <h2>3. Offline Translation</h2>
-        <p>Translation uses the iOS Translation Framework which works on-device without requiring an internet connection.</p>
+        <h2>3. Camera, Photo Library and Location</h2>
+        <ul>
+            <li><strong>Camera and photo library:</strong> Used when you attach a receipt photo, pick photos for a trip share image, or save a share image. Photos are not uploaded anywhere unless you share them yourself through the system share sheet.</li>
+            <li><strong>Location:</strong> Used only while the app is in use and when you add a place. Coordinates are sent to Apple's map service to look up the place name, then stored with the expense on your device.</li>
+        </ul>
+        <p>Free-text translation uses Apple's Translation framework, which runs on-device (iOS 18 or later, after the language pack is downloaded).</p>
 
         <h2>4. Exchange Rates</h2>
-        <p>The app fetches exchange rates from Exchange Rates API but does not send any of your personal data.</p>
+        <p>The app fetches exchange rates from Frankfurter (api.frankfurter.dev), sending only the currency codes it needs and none of your personal data. As with any website, the provider may see your IP address.</p>
 
         <h2>5. No Tracking</h2>
         <p>Say What Pay:</p>
         <ul>
             <li>Does not use analytics or tracking</li>
             <li>Has no advertisements</li>
-            <li>Does not share data with third parties</li>
+            <li>Does not sell or share your data with third parties</li>
+            <li>Deleting the app deletes all data stored in it</li>
         </ul>
 
         <h2>6. Contact Us</h2>

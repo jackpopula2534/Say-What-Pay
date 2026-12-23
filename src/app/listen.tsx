@@ -1,7 +1,7 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Linking, Pressable, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Animated, Linking, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { amountWordsTh } from '../core/format';
 import { ListenError, ListenHandle, listenerMode, startListening } from '../core/listening';
 import { parsePriceFor } from '../core/parsePrice';
@@ -99,7 +99,7 @@ export default function Listen() {
     const again = phrases.find((p) => p.id === 'again');
     const write = phrases.find((p) => p.id === 'write');
     return (
-      <Screen title="ฟังไม่สำเร็จ" onBack={() => router.back()}>
+      <Screen title="ฟังไม่สำเร็จ" onBack={() => router.back()} maxWidth={640}>
         <View style={styles.wrap}>
           <View style={{ alignItems: 'center', gap: 10 }}>
             <View style={[styles.errorIcon, { backgroundColor: t.redT }]}><Icon name="alert" size={36} color={t.red} /></View>
@@ -125,6 +125,9 @@ export default function Listen() {
           ) : (
             <Button label="ฟังอีกครั้ง" icon="refresh" onPress={start} />
           )}
+          {Platform.OS === 'android' && (error === 'unavailable' || error === 'permission') && (
+            <Button kind="secondary" label="วิธีตั้งค่า Android" icon="settings" onPress={() => router.push('/android-setup')} />
+          )}
           <Button kind="secondary" label="พิมพ์ยอดเอง" onPress={typeAmount} />
         </View>
       </Screen>
@@ -132,7 +135,7 @@ export default function Listen() {
   }
 
   return (
-    <Screen noHeader>
+    <Screen noHeader maxWidth={720}>
       <View style={[styles.wrap, { alignItems: 'center' }]}>
         <View style={styles.top}>
           <Pressable accessibilityRole="button" onPress={() => router.back()} style={{ height: 44, justifyContent: 'center' }}>
